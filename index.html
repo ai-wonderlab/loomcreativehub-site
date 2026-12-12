@@ -504,6 +504,57 @@ figure img{width:100%;height:auto}
 }
 @media (prefers-reduced-motion:reduce){ *{scroll-behavior:auto!important;transition-duration:.01s!important} .htag.tick .htag-b{animation:none} .cmap.in .cmap-list a{transition-delay:0s} }
 
+
+/* ── fresh off the plane: Tsakiris Mallas takes Paris ── */
+#paris{padding-block:0}
+.prpin{height:380vh;position:relative}
+.prstage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;color:var(--ink)}
+.pr-fog{position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(120% 85% at 50% 30%,#f1efeb 0%,#dcd9d3 52%,#c6c2bb 100%)}
+.pr-top{position:absolute;left:0;right:0;top:calc(env(safe-area-inset-top,0px) + clamp(64px,9vh,104px) + var(--sh,0px));text-align:center;pointer-events:none}
+.pr-eye{justify-content:center;transition:color .7s}
+.pr-h{margin-top:clamp(8px,1.6vh,16px)}
+.pr-brand{display:block;position:relative;z-index:1;font-size:clamp(46px,6.9vw,150px);line-height:.8;letter-spacing:-.005em;transition:color .7s;will-change:transform}
+.pr-takes{display:block;font-size:clamp(40px,4.5vw,90px);line-height:.9;color:var(--hot);transform:rotate(-5deg);margin-top:-.12em;position:relative;z-index:6;transition:color .7s;text-shadow:2px 2px 0 rgba(255,255,255,.55)}
+.prstage.is-night .pr-eye,.prstage.is-night .pr-brand{color:var(--cream)}
+.prstage.is-night .pr-takes{color:var(--yellow);text-shadow:2px 2px 0 #000}
+.prscreen{position:absolute;left:0;top:0;z-index:2;margin:0;background:var(--cream);padding:8px;box-shadow:5px 7px 0 rgba(0,0,0,.6);transform-origin:50% 0;will-change:transform;cursor:pointer}
+.prvids{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;background:#0d0a08}
+.prvids video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s;pointer-events:none}
+.prvids video.on{opacity:1}
+.pr-n{position:absolute;left:16px;top:-15px;z-index:3;font-family:var(--f-flex);font-variation-settings:'wdth' 125;font-weight:700;font-size:12px;letter-spacing:.14em;background:var(--ink);color:var(--cream);padding:6px 10px 5px;box-shadow:2px 2px 0 rgba(0,0,0,.4)}
+.pr-n b{color:var(--yellow);font-weight:900}
+.pr-tap{position:absolute;right:18px;top:-18px;z-index:3;font-size:clamp(18px,1.7vw,26px);line-height:1;background:var(--yellow);color:var(--ink);padding:4px 12px 5px;transform:rotate(3deg);box-shadow:2px 2px 0 var(--ink);transition:transform .2s}
+.prscreen:hover .pr-tap{transform:rotate(-2deg) scale(1.06)}
+.pr-caps{position:absolute;left:4px;right:0;top:calc(100% + 14px);height:2.4em;color:var(--ink);transition:color .7s}
+.prstage.is-night .pr-caps{color:var(--cream)}
+.pr-caps p{position:absolute;left:0;top:0;font-size:clamp(20px,1.8vw,30px);line-height:1.05;opacity:0;transform:translateY(8px);transition:opacity .45s,transform .45s}
+.pr-caps p.on{opacity:1;transform:none}
+.pr-line{position:absolute;z-index:7;left:0;right:0;top:var(--ly,80%);text-align:center;padding-inline:var(--gut);opacity:0;transform:translateY(14px);pointer-events:none}
+.pr-line p{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.35em .7em}
+.pr-line .wide{font-size:clamp(18px,2.2vw,36px);color:var(--cream);text-shadow:2px 2px 0 #000}
+.pr-line .hand{font-size:clamp(21px,2.1vw,34px);background:var(--yellow);color:var(--ink);padding:2px 12px 4px;transform:rotate(-2.5deg);box-shadow:2px 2px 0 #000}
+.pr-after{padding-block:clamp(26px,5vh,56px) clamp(70px,12vh,140px)}
+.pr-after .credit{margin-top:0;color:var(--cream)}
+.prbox{position:fixed;inset:0;z-index:40;background:rgba(14,10,24,.93);display:grid;place-items:center;padding:clamp(14px,3vw,40px)}
+.prbox-in{position:relative;width:min(92vw,calc(84svh*16/9));aspect-ratio:16/9;background:#000;box-shadow:6px 8px 0 #000}
+.prbox video{width:100%;height:100%;object-fit:contain;background:#000}
+.prbox-x{position:absolute;right:-6px;top:-20px;font-size:24px;line-height:1;background:var(--yellow);color:var(--ink);padding:5px 14px 7px;border:2px solid var(--ink);border-radius:999px;box-shadow:3px 3px 0 var(--ink)}
+@media (max-width:699px){
+  .pr-top{top:calc(env(safe-area-inset-top,0px) + 70px + var(--sh,0px))}
+  .pr-brand{font-size:clamp(32px,11.2vw,88px)}
+  .pr-takes{font-size:clamp(36px,11vw,64px)}
+  .prscreen{padding:5px;box-shadow:3px 4px 0 rgba(0,0,0,.6)}
+  .pr-caps{top:calc(100% + 12px)}
+  .pr-caps p{font-size:22px}
+  .pr-tap{font-size:18px;right:10px}
+  .pr-n{left:10px}
+  .pr-line .wide{font-size:17px}.pr-line .hand{font-size:21px}
+  .prbox-x{right:0}
+}
+@media (prefers-reduced-motion:reduce){
+  .prpin{height:auto}
+  .prstage{position:relative;height:100svh}
+}
 </style>
 </head>
 <body>
@@ -588,6 +639,45 @@ figure img{width:100%;height:auto}
         <div class="mq-row" aria-hidden="true"><span>your cultural translator <i>✳</i> your creative friend <i>✳</i> your designated driver <i>✳</i> your spirit guide <i>✳</i> </span><span>your cultural translator <i>✳</i> your creative friend <i>✳</i> your designated driver <i>✳</i> your spirit guide <i>✳</i> </span><span>your cultural translator <i>✳</i> your creative friend <i>✳</i> your designated driver <i>✳</i> your spirit guide <i>✳</i> </span></div>
       </div>
       <p class="hand hub-go">keep scrolling — you're the shuttle now.</p>
+    </div>
+  </section>
+
+  <!-- ─────────────── fresh off the plane: Tsakiris Mallas takes Paris ─────────────── -->
+  <section id="paris" class="band dark" data-weft="night" data-name="takes Paris" data-says="Tsakiris Mallas, the PR trip" aria-labelledby="pr-h">
+    <div class="prpin" id="prpin">
+      <div class="prstage" id="prstage">
+        <div class="pr-fog" aria-hidden="true"></div>
+        <div class="pr-top">
+          <p class="eyebrow pr-eye">fresh off the plane <span aria-hidden="true">✳</span> autumn ’26</p>
+          <h2 id="pr-h" class="pr-h"><span class="tight pr-brand">Tsakiris Mallas</span><span class="hand pr-takes">takes Paris</span></h2>
+        </div>
+        <figure class="prscreen" id="prscreen" tabindex="0" role="button" aria-label="Watch the film with sound">
+          <div class="prvids">
+            <video muted playsinline preload="none" data-pr="a/pr_jour.mp4" data-prs="a/pr_jour_s.mp4" poster="a/pr_jour_p.webp" aria-label="Paris by day: the creators on the street and at an illustration workshop" class="on"></video>
+            <video muted playsinline preload="none" data-pr="a/pr_iconique.mp4" data-prs="a/pr_iconique_s.mp4" poster="a/pr_iconique_p.webp" aria-label="Kate and Alexandra at night by the Louvre"></video>
+            <video muted playsinline preload="none" data-pr="a/pr_camera.mp4" data-prs="a/pr_camera_s.mp4" poster="a/pr_camera_p.webp" aria-label="Place Vendôme at night: the creators, the boots, a YOU, ME, TSAKIRIS MALLAS, PARIS tote"></video>
+          </div>
+          <p class="pr-n" aria-hidden="true"><b>1</b> / 3</p>
+          <p class="hand pr-tap" aria-hidden="true">tap for sound</p>
+          <figcaption class="pr-caps">
+          <p class="hand on">un peu de Paris, beaucoup de Tsakiris Mallas</p>
+          <p class="hand">iconique. Kate &amp; Alexandra</p>
+          <p class="hand">all we know is how it makes us feel when the camera’s on.</p>
+          </figcaption>
+        </figure>
+        <div class="pr-line">
+          <p><b class="wide">Paris, our cut.</b> <span class="hand">how it actually felt.</span></p>
+        </div>
+      </div>
+    </div>
+    <div class="wrap pr-after">
+      <p class="credit">A PR trip for Tsakiris Mallas, autumn 2026. Creators: Despina, Alexandra, Sia, Kate, Theodora. Trip, creator programme &amp; content direction: LOOM. These three films: LOOM’s own cut, from the trip.</p>
+    </div>
+    <div class="prbox" id="prbox" hidden>
+      <div class="prbox-in">
+        <video id="prboxv" controls playsinline preload="none"></video>
+        <button type="button" class="prbox-x hand" id="prboxx" aria-label="Close">close ✕</button>
+      </div>
     </div>
   </section>
 
@@ -887,7 +977,7 @@ figure img{width:100%;height:auto}
       <h2 id="ed-h" class="ed-h"><span class="ser">We teach what we learn.</span> <span class="loud">And vice versa.</span></h2>
       <p class="hand ed-s">class of ’25–’26 —</p>
       <ol class="log">
-        <li class="next"><a href="https://www.athenscollege.edu.gr/lifelonglearning/programs/subjects/2026/10/07/lifelonglearning-calendar/isagogi-se-short-form-content-ke-nees-platformes-tiktok-reels-youtube-shorts-ai-tools-and-digital-storytelling" target="_blank" rel="noopener"><time>Oct–Nov ’26</time><span class="what">Introduction to Short-Form Content &amp; New Platforms: TikTok, Reels, YouTube Shorts, AI Tools &amp; Digital Storytelling</span><span class="host">Athens College Lifelong Learning</span><span class="fmt">short course</span><em>coming soon</em></a></li>
+        <li><a href="https://www.athenscollege.edu.gr/lifelonglearning/programs/subjects/2026/10/07/lifelonglearning-calendar/isagogi-se-short-form-content-ke-nees-platformes-tiktok-reels-youtube-shorts-ai-tools-and-digital-storytelling" target="_blank" rel="noopener"><time>Oct–Nov ’26</time><span class="what">Introduction to Short-Form Content &amp; New Platforms: TikTok, Reels, YouTube Shorts, AI Tools &amp; Digital Storytelling</span><span class="host">Athens College Lifelong Learning</span><span class="fmt">short course</span></a></li>
         <li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7472568286371610624" target="_blank" rel="noopener"><time>June ’26</time><span class="what">How to build a successful social media presence and convert it to business value</span><span class="host">ALBA · AHEAD</span><span class="fmt">workshop</span></a></li>
         <li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7470818337212747776" target="_blank" rel="noopener"><time>June ’26</time><span class="what">TikTok for Dummies (&amp; Entrepreneurs)</span><span class="host">Venture Garden</span><span class="fmt">seminar</span></a></li>
         <li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7406358399837192192" target="_blank" rel="noopener"><time>Dec ’25</time><span class="what">LOOM × Εξέλιξη Ζωής: TikTok Learning Day, part 2</span><span class="host">Exelixi Zois</span><span class="fmt">workshop</span></a></li>
@@ -908,9 +998,10 @@ figure img{width:100%;height:auto}
       <p class="eyebrow">clients, so far</p>
       <h2 id="cl-h" class="cl-h"><span class="loud fit">got loomed</span> <span class="hand">(you'd be in good company)</span></h2>
       <ul class="rack" id="rack">
-        <li>Tsakiris Mallas</li><li lang="el">Τυροκομείο Καλομοίρης</li><li>Sinsay</li><li>Golden Gym</li><li>Sun of a Beach</li><li>Blue Sails</li>
-        <li>Rom Com</li><li>Candelinas Athens</li><li>mimi bar Athens</li><li>Fresh Line</li><li>Kaya Healgram</li><li>Livewise</li>
-        <li>Venture Garden</li><li>Alba Hub for Entrepreneurship &amp; Development</li><li>Plinthos Architects</li><li lang="el" style="text-transform:none">μάιμέτσοβο</li><li>Uplodio</li><li>Tierra</li>
+        <li>Tsakiris Mallas</li><li>Levi's</li><li lang="el">Τυροκομείο Καλομοίρης</li><li>L'Oréal</li><li>Athens College</li><li>Sinsay</li>
+        <li>Golden Gym</li><li>The Tidy Guru</li><li>FAOS</li><li>Sun of a Beach</li><li>Blue Sails</li><li>Rom Com</li>
+        <li>Candelinas Athens</li><li>mimi bar Athens</li><li>Livewise</li><li>Fresh Line</li><li>Kaya Healgram</li><li>Venture Garden</li>
+        <li>Alba Hub for Entrepreneurship &amp; Development</li><li>Plinthos Architects</li><li lang="el" style="text-transform:none">μάιμέτσοβο</li><li>Uplodio</li><li>Tierra</li>
       </ul>
       <div class="swatches">
         <figure class="jq sw" data-paper="yellow"><img src="a/bs_deck.webp" alt="Two people on the deck of a catamaran off a rocky Greek coast" width="975" height="1300" loading="lazy" decoding="async"><figcaption>Blue Sails — our Mamma Mia-coded account</figcaption></figure>
@@ -2492,6 +2583,111 @@ init();
 
 })();
 
+</script>
+
+<script>
+/* ── fresh off the plane: Tsakiris Mallas takes Paris ──
+   One sticky stage, three of LOOM's own films from the trip: Paris by day in the fog,
+   then the night takes over and the screen cuts to the next film as you scroll.
+   Tap the screen to watch the film that is on, whole, with sound. */
+(() => {
+  const stage = document.getElementById('prstage'); if (!stage) return;
+  const pin = document.getElementById('prpin');
+  const fog = stage.querySelector('.pr-fog'), brand = stage.querySelector('.pr-brand'), line = stage.querySelector('.pr-line');
+  const scr = document.getElementById('prscreen'), num = scr.querySelector('.pr-n b');
+  const vids = [...scr.querySelectorAll('video')], caps = [...scr.querySelectorAll('.pr-caps p')];
+  const box = document.getElementById('prbox'), bv = document.getElementById('prboxv'), bx = document.getElementById('prboxx');
+  const RMq = matchMedia('(prefers-reduced-motion: reduce)');
+  const CUTS = [.36, .68];                       // where the screen cuts to the next film
+  const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+  const lin = (a, b, v) => clamp((v - a) / (b - a), 0, 1);
+  const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+  const lerp = (a, b, t) => a + (b - a) * t;
+  let W = 0, H = 0, G = null, near = false, raf = 0, lastP = -1, cur = -1, small = false;
+
+  function layout() {
+    W = stage.clientWidth; H = stage.clientHeight;
+    const mob = W < 700;
+    const bp = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--bandpx')) || (mob ? clamp(H * .15, 84, 130) : clamp(H * .2, 120, 210));
+    stage.style.setProperty('--sh', '0px');
+    const sr = stage.getBoundingClientRect(), br = brand.getBoundingClientRect();
+    const lineH = line.offsetHeight || 40, capH = mob ? 66 : 50, pad = mob ? 10 : 16;
+    const top = (br.top - sr.top) + br.height + (mob ? 30 : 22);
+    const bottom = H - bp - lineH - (mob ? 16 : 22);
+    const sh = Math.max(120, Math.min(bottom - top - capH, (W * (mob ? .94 : .8) - pad) * 9 / 16));
+    const sw = sh * 16 / 9 + pad;
+    scr.style.width = sw + 'px';
+    // centre the whole composition (masthead, film, caption) between the top and the last line
+    const shift = Math.max(0, (bottom - top - (sh + pad + capH)) / 2) * (mob ? 1 : .6);
+    stage.style.setProperty('--sh', shift.toFixed(1) + 'px');
+    G = { mob, x: (W - sw) / 2, y: top + shift };
+    line.style.setProperty('--ly', (bottom + (mob ? 8 : 12)) + 'px');
+    lastP = -1;
+  }
+  function progress() {
+    if (RMq.matches) return 1;
+    const r = pin.getBoundingClientRect();
+    return clamp(-r.top / Math.max(1, r.height - H), 0, 1);
+  }
+  function show(k) {
+    if (k === cur) return; cur = k;
+    vids.forEach((v, i) => { v.classList.toggle('on', i === k); if (i === k) { try { v.currentTime = 0; } catch (e) {} } });
+    caps.forEach((c, i) => c.classList.toggle('on', i === k));
+    num.textContent = k + 1;
+    playState();
+  }
+  function frame() {
+    raf = 0; if (!G) layout();
+    const p = progress(); if (Math.abs(p - lastP) < 1e-4) return; lastP = p;
+    fog.style.opacity = (1 - ease(lin(.30, .42, p))).toFixed(3);
+    stage.classList.toggle('is-night', p > .36);
+    brand.style.transform = `translateX(${lerp(2.5, -2.5, p).toFixed(2)}vw)`;
+    const t = ease(lin(0, .14, p));
+    scr.style.transform = `translate(${G.x.toFixed(1)}px,${G.y.toFixed(1)}px) rotate(${lerp(-2.6, -0.8, t).toFixed(2)}deg) scale(${lerp(.86, 1, t).toFixed(3)})`;
+    show(p < CUTS[0] ? 0 : p < CUTS[1] ? 1 : 2);
+    const lo = ease(lin(.84, .94, p));
+    line.style.opacity = lo.toFixed(3); line.style.transform = `translateY(${((1 - lo) * 14).toFixed(1)}px)`;
+  }
+  const ask = () => { if (!raf) raf = requestAnimationFrame(frame); };
+
+  /* the films: fetched when the band comes near (lighter cuts on phones), only the one on screen plays */
+  function load() {
+    small = W ? W < 700 : innerWidth < 700;
+    vids.forEach(v => { if (!v.src) { v.src = small ? v.dataset.prs : v.dataset.pr; v.loop = true; v.load(); } });
+  }
+  function playState() {
+    vids.forEach((v, i) => {
+      const want = near && i === cur && box.hidden;
+      if (want && v.paused) { const pr = v.play(); if (pr && pr.catch) pr.catch(() => {}); }
+      else if (!want && !v.paused) v.pause();
+    });
+  }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) load(); }), { rootMargin: '200% 0px 200% 0px' }).observe(pin);
+    new IntersectionObserver(es => es.forEach(e => { near = e.isIntersecting; playState(); }), { threshold: 0.02 }).observe(stage);
+  } else { load(); near = true; }
+
+  /* the whole film, with sound */
+  function open() {
+    const v = vids[Math.max(0, cur)];
+    bv.src = v.dataset.pr; bv.muted = false; box.hidden = false; playState();
+    const pr = bv.play(); if (pr && pr.catch) pr.catch(() => {}); bx.focus({ preventScroll: true });
+  }
+  function close() {
+    bv.pause(); bv.removeAttribute('src'); bv.load(); box.hidden = true; playState();
+    scr.focus({ preventScroll: true });
+  }
+  scr.addEventListener('click', open);
+  scr.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+  bx.addEventListener('click', close);
+  box.addEventListener('click', e => { if (e.target === box) close(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !box.hidden) close(); });
+
+  addEventListener('scroll', ask, { passive: true });
+  addEventListener('resize', () => { G = null; ask(); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { G = null; ask(); });
+  ask();
+})();
 </script>
 </body>
 </html>
