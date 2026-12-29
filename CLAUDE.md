@@ -23,31 +23,35 @@ Do not delete or rename: `CNAME` (keeps the custom domain), `.nojekyll` (tells G
 ## Structure
 
 - `index.html` — **the whole site in one file** (~215 KB): HTML + one `<style>` block + one `<script>` block. Edit this file to change anything.
-- `a/` — all images and videos (WebP + MP4, ~22 MB with the Paris films). Posters for videos end in `_p.webp`.
+- `a/` — all images and videos (WebP + MP4, ~22 MB with the Paris films). Posters for videos end in `_p.webp`. Some belong to the first version and are not on the page any more.
+- `f/` — Neutral Face Bold, the headline font, with its licence note.
 - `404.html` — "Loose end" page.
 - `og.jpg`, favicons, `robots.txt`, `sitemap.xml`.
-- Fonts come from Google Fonts: Oi, Roboto Flex, Noto Serif Display, Covered By Your Grace, Mynerve.
+- Fonts: **Neutral Face** (headlines, from `f/`, capitals only, no Greek), **Montserrat** (everything you read), **Manrope** (Greek, since the other two have none), Oi (the loud one), Covered By Your Grace + Mynerve (handwriting), Roboto Flex (only where the width of the letters moves). No serif and no italics: Angie does not like them. Greek in capitals carries no tonos: wrap Greek in `lang="el"` and the browser drops it.
 
 ### The concept: a cloth you pull apart
 
 The site is one long cloth. Each section is a `<section class="band" data-weft="colour" data-name="…" data-says="…">`. The phone navigation ("hang tag") and the "map of the whole cloth" read `data-name` / `data-says` from the sections, so keep those attributes when you add or rename a section.
 
-Sections, in order (ids in `index.html`):
+Sections, in order (ids in `index.html`), after Angie's rounds of 29 December 2026:
 
-1. `pull` — hero. "There is a loose thread on this cloth. Pull it."
-2. `hub` — who we are. People make culture, departments make decks.
-2b. `paris` — fresh off the plane: "Tsakiris Mallas takes Paris", the autumn 2026 PR trip, told with LOOM's own three horizontal films from the trip (the ones on @loomcreativehub__ — Angie's choice, not the creators' vertical edits). A sticky stage: a framed 16:9 screen under the masthead; Paris by day in the fog, then night, and the screen cuts film to film as you scroll (1/3 jour, 2/3 iconique, 3/3 camera). Captions under the screen are the films' own Instagram captions. Tap the screen for the film on screen, whole, with sound. Files: `a/pr_{jour,iconique,camera}.mp4` (1280×720, with sound), `_s.mp4` (854×480, silent, used on phones), `_p.webp` posters. Its own `<script>` sits just before `</body>`. Added 12 December 2026.
+1. `pull` — hero. "There is a loose thread on this cloth. Pull it." Its speed is `PACE` in the script; `#pull` is 760vh / PACE.
+2. `hub` — who we are, with three photos. People make culture, departments make decks.
 3. `five` — the five threads (what we do), index of the next five.
 4. `t-question` — thread one: cultural analysis & market research ("your cultural translator").
-5. `t-direction` — thread two: creative consulting ("your spirit guide").
-6. `t-story` — thread three: creative content & storytelling ("your creative friend").
-7. `t-room` — thread four: PR & cultural communication ("your designated driver").
-8. `t-whatif` — thread five: creative lab projects (interactive pattern painter).
-9. `whole` — case study, all five threads on one job: φεταλόβερ for Τυροκομείο Καλομοίρης.
-10. `people` — LOOMístas, the team.
-11. `edu` — we also teach (Athens College lifelong learning course, Oct–Nov 2026 — done).
-12. `clients` — got loomed: Tsakiris Mallas, Levi's, Τυροκομείο Καλομοίρης, L'Oréal, Athens College, Sinsay, Golden Gym, The Tidy Guru, FAOS, Sun of a Beach, Blue Sails, Rom Com, Candelinas, …
-13. `knot` — say hello. "The person is still the point." — Angie Simon. hello@, Instagram, LinkedIn.
+5. `edu` — we also teach.
+6. `t-room` — thread two: PR & cultural communication ("your designated driver"). Boarding pass, Athens → Paris.
+7. `paris` — "Tsakiris Mallas takes Paris", the autumn 2026 PR trip, told with LOOM's own three horizontal films from the trip (the ones on @loomcreativehub__ — Angie's choice, not the creators' vertical edits). A sticky stage: a framed 16:9 screen under the masthead; night, then Paris by day in the fog, then night again (Angie: the white one in the middle, to break it); the screen cuts film to film as you scroll (1/3 iconique, 2/3 jour, 3/3 camera). Captions under the screen are the films' own Instagram captions. Tap the screen for the film on screen, whole, with sound. Files: `a/pr_{jour,iconique,camera}.mp4` (1280×720, with sound), `_s.mp4` (854×480, silent, used on phones), `_p.webp` posters. Its own `<script>` sits just before `</body>`. Added 12 December 2026. No text under it, by Angie's choice.
+8. `events` — creator events: PR + content + campaign. General on purpose: photos from Sinsay, FAOS and Kalomiris, no captions.
+9. `t-story` — thread three: creative content & storytelling ("your creative friend"). The strip of reels.
+10. `campaigns` — the strip of stills: Tsakiris Mallas × Blue Sails, φεταλόβερ, Golden Gym Faces, Summer Fruit Club, Kalomiris FW25. One `.cp-g` per campaign, and one `.cp-t` title in the same order; the title follows the campaign that fills the screen.
+11. `lens` — LOOM LENS, a mini campaign inside the campaign.
+12. `t-direction` — thread four: creative consulting ("your spirit guide"). A line that gets lost and finds its way out.
+13. `t-whatif` — thread five: creative lab projects (interactive pattern painter), then "Play that works." with Iliana's three posters.
+14. `clients` — got loomed: the client list.
+15. `knot` — say hello. hello@, Instagram, LinkedIn. No quote for now.
+
+The client list holds only names Angie has confirmed; ask her before adding one. She took some early showcase work and lines out on purpose, so ask her too before bringing anything back from the first version.
 
 ## How to work on it
 
