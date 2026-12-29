@@ -36,20 +36,19 @@ The site is one long cloth. Each section is a `<section class="band" data-weft="
 Sections, in order (ids in `index.html`), after Angie's rounds of 29 December 2026:
 
 1. `pull` — hero. "There is a loose thread on this cloth. Pull it." Its speed is `PACE` in the script; `#pull` is 760vh / PACE.
-2. `hub` — who we are, with three photos. People make culture, departments make decks.
-3. `five` — the five threads (what we do), index of the next five.
-4. `t-question` — thread one: cultural analysis & market research ("your cultural translator").
-5. `edu` — we also teach.
-6. `t-room` — thread two: PR & cultural communication ("your designated driver"). Boarding pass, Athens → Paris.
-7. `paris` — "Tsakiris Mallas takes Paris", the autumn 2026 PR trip, told with LOOM's own three horizontal films from the trip (the ones on @loomcreativehub__ — Angie's choice, not the creators' vertical edits). A sticky stage: a framed 16:9 screen under the masthead; night, then Paris by day in the fog, then night again (Angie: the white one in the middle, to break it); the screen cuts film to film as you scroll (1/3 iconique, 2/3 jour, 3/3 camera). Captions under the screen are the films' own Instagram captions. Tap the screen for the film on screen, whole, with sound. Files: `a/pr_{jour,iconique,camera}.mp4` (1280×720, with sound), `_s.mp4` (854×480, silent, used on phones), `_p.webp` posters. Its own `<script>` sits just before `</body>`. Added 12 December 2026. No text under it, by Angie's choice.
-8. `events` — creator events: PR + content + campaign. General on purpose: photos from Sinsay, FAOS and Kalomiris, no captions.
-9. `t-story` — thread three: creative content & storytelling ("your creative friend"). The strip of reels.
-10. `campaigns` — the strip of stills: Tsakiris Mallas × Blue Sails, φεταλόβερ, Golden Gym Faces, Summer Fruit Club, Kalomiris FW25. One `.cp-g` per campaign, and one `.cp-t` title in the same order; the title follows the campaign that fills the screen.
-11. `lens` — LOOM LENS, a mini campaign inside the campaign.
-12. `t-direction` — thread four: creative consulting ("your spirit guide"). A line that gets lost and finds its way out.
-13. `t-whatif` — thread five: creative lab projects (interactive pattern painter), then "Play that works." with Iliana's three posters.
-14. `clients` — got loomed: the client list.
-15. `knot` — say hello. hello@, Instagram, LinkedIn. No quote for now.
+2. `five` — the five threads (what we do), index of the next five. The first band on the loom: its stage is sticky, and the reed comes down over the first 0.9 screens (`firstEl` in the script, `data-land`).
+3. `t-question` — thread one: cultural analysis & market research ("your cultural translator").
+4. `edu` — we also teach.
+5. `t-room` — thread two: PR & cultural communication ("your designated driver"). Boarding pass, Athens → Paris.
+6. `paris` — "Tsakiris Mallas takes Paris", the autumn 2026 PR trip, told with LOOM's own three horizontal films from the trip (the ones on @loomcreativehub__ — Angie's choice, not the creators' vertical edits). A sticky stage: a framed 16:9 screen under the masthead; night, then Paris by day in the fog, then night again (Angie: the white one in the middle, to break it); the screen cuts film to film as you scroll (1/3 iconique, 2/3 jour, 3/3 camera). Captions under the screen are the films' own Instagram captions. Tap the screen for the film on screen, whole, with sound. Files: `a/pr_{jour,iconique,camera}.mp4` (1280×720, with sound), `_s.mp4` (854×480, silent, used on phones), `_p.webp` posters. Its own `<script>` sits just before `</body>`. Added 12 December 2026. No text under it, by Angie's choice.
+7. `events` — creator events: PR + content + campaign. General on purpose, no captions. Photos are Angie's own picks from the FAOS wrapping party, plus Sinsay and Kalomiris.
+8. `t-story` — thread three: creative content & storytelling ("your creative friend"). The strip of reels.
+9. `campaigns` — one word, "Campaigns", and one long mixed row of stills that passes under it (Kalomiris, Tsakiris Mallas × Blue Sails, Golden Gym Run Club). No titles, no captions. The order of the pictures is the order in the HTML; each `<img>` carries its height, tilt and lift in `--h --r --y`.
+10. `lens` — LOOM LENS, a mini campaign inside the campaign.
+11. `t-direction` — thread four: creative consulting ("your spirit guide"). A line that gets lost and finds its way out.
+12. `t-whatif` — thread five: creative lab projects (interactive pattern painter), then "Play that works." with Iliana's three posters.
+13. `clients` — got loomed: the client list, in Angie's order, all in Latin letters and in one font.
+14. `knot` — say hello. hello@, Instagram, LinkedIn. No quote and no credits line for now.
 
 The client list holds only names Angie has confirmed; ask her before adding one. She took some early showcase work and lines out on purpose, so ask her too before bringing anything back from the first version.
 
@@ -66,3 +65,5 @@ The client list holds only names Angie has confirmed; ask her before adding one.
 - Instagram handle is `loomcreativehub__` (two underscores).
 - The repo describes itself as "built files" because the first version was generated inside a Claude session; there is no separate source. `index.html` **is** the source now.
 - Text is in English with Greek words kept on purpose (φεταλόβερ, τριαλαλούμ, LOOMístria). Keep the voice: short, playful, no corporate.
+- **No long dashes on the page** (neither the em nor the en dash), in visible text, titles, alt text or the share image. Angie's rule. Use a comma, a colon, a full stop or `·`.
+- `og.jpg` is a 1200×630 picture of the opening screen. If the words of the opening change, take it again.
