@@ -179,8 +179,8 @@ figure img{width:100%;height:auto}
 #hub{padding:0;height:195vh}
 #hub .pin{position:sticky;top:0;height:100vh;height:100svh;padding:clamp(64px,10vh,110px) var(--gut) calc(var(--bandpx,160px) + 22px);display:flex;flex-direction:column;justify-content:center;gap:clamp(8px,2vh,24px);overflow:hidden}
 .hub-pre{font-size:clamp(24px,2.7vw,42px);transform:rotate(-2deg);transform-origin:0 50%}
-.hub-h .ser{display:block;font-size:clamp(36px,5.8vw,100px);line-height:1}
-.hub-h .loud{font-size:clamp(40px,9.3vw,164px);line-height:.98}
+.hub-h .ser{display:block;font-size:clamp(32px,4.4vw,78px);line-height:1}
+.hub-h .loud{font-size:clamp(40px,6.2vw,110px);line-height:1}
 .weave-mq{margin-inline:calc(var(--gut)*-1);overflow:hidden;position:relative;background:var(--ink);color:var(--cream);transform:rotate(-1.2deg) scaleX(1.02);margin-block:clamp(4px,1.2vh,14px)}
 .mq-row{display:flex;white-space:nowrap;will-change:transform;font-family:var(--f-flex);font-variation-settings:'wdth' 140;font-weight:850;text-transform:uppercase;font-size:clamp(17px,2.4vw,38px);line-height:1;padding:.42em 0 .4em}
 .mq-row i{font-style:normal;color:var(--yellow);padding:0 .5em}
@@ -213,7 +213,7 @@ figure img{width:100%;height:auto}
 /* ── thread two: the direction ── */
 
 /* ── thread three: the story ── */
-.fspin{height:330vh;position:relative;margin-top:clamp(10px,3vh,40px)}
+.fspin{height:310vh;position:relative;margin-top:clamp(10px,3vh,40px)}
 .fsstage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
 .fs-big{position:absolute;left:0;top:clamp(58px,8vh,90px);font-family:var(--f-vary);font-variation-settings:'wdth' var(--wd,151);font-weight:1000;text-transform:uppercase;font-size:clamp(46px,10.6vw,196px);line-height:.8;white-space:nowrap;color:var(--hot);letter-spacing:-.03em;will-change:transform;transform-origin:0 0}
 .fstrack{position:absolute;left:0;bottom:calc(var(--bandpx,160px) + 9.5vh);display:flex;align-items:flex-end;gap:clamp(14px,2.4vw,38px);padding-left:10vw;will-change:transform}
@@ -227,14 +227,13 @@ figure img{width:100%;height:auto}
 .fs-sub{position:absolute;left:var(--gut);right:var(--gut);bottom:calc(var(--bandpx,160px) + 2.2vh);display:flex;flex-wrap:wrap;gap:.2em 1em;align-items:baseline}
 .fs-sub .say{font-size:clamp(15px,1.5vw,22px)}.fs-sub .hand{font-size:clamp(19px,2vw,30px)}
 .lens{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,80px);align-items:center}
-.lens h3{font-size:clamp(40px,7vw,120px);line-height:.86;margin-top:.25em}
 .lens .say{font-size:clamp(18px,1.8vw,28px);margin-top:1.6em}
 .lens .hand{font-size:clamp(22px,2.2vw,34px);margin-top:.5em;transform:rotate(-2deg);transform-origin:0 50%}
 .lens-g{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,1.6vw,24px)}
 .lens-g figure:nth-child(3n+2){margin-top:14%}
 
 /* ── thread four: the room ── */
-.rtpin{height:190vh;position:relative;margin-top:clamp(10px,3vh,40px)}
+.rtpin{height:185vh;position:relative;margin-top:clamp(10px,3vh,40px)}
 .rtstage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
 .rt{position:absolute;left:0;top:7vh;width:100%;height:calc(100% - var(--bandpx,160px) - 9vh)}
 #rtghost{fill:none;stroke:rgba(243,238,227,.75);stroke-width:3.2;stroke-dasharray:.5 12;stroke-linecap:round}
@@ -253,15 +252,6 @@ figure img{width:100%;height:auto}
 .rt-v{right:clamp(14px,5vw,90px);bottom:calc(var(--bandpx,160px) + 5vh);width:clamp(150px,25vw,400px)}
 .rt-i{left:33vw;bottom:calc(var(--bandpx,160px) + 7vh);width:clamp(150px,27vw,430px)}
 .rt-say{position:absolute;right:var(--gut);top:clamp(64px,10vh,110px);font-size:clamp(24px,3vw,48px);transform:rotate(3deg)}
-.sfc{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(24px,5vw,80px);align-items:center}
-.sfc-pics{position:relative;display:grid;grid-template-columns:repeat(6,1fr);align-items:center}
-.sfc-pics figure:nth-child(1){grid-column:1/4;grid-row:1;z-index:2}
-.sfc-pics figure:nth-child(2){grid-column:3/6;grid-row:1;margin-top:26%;z-index:3}
-.sfc-pics figure:nth-child(3){grid-column:5/7;grid-row:1;margin-top:-58%;z-index:1}
-.sfc h3 .ser{display:block;font-size:clamp(30px,4.2vw,70px);line-height:1;margin-top:.35em}
-.sfc h3 .wide{display:block;font-size:clamp(30px,4.2vw,70px);line-height:1;color:var(--loud);text-shadow:.035em .035em 0 var(--shadow)}
-.sfc .lede{margin-top:1.1em}
-.sfc .hand{font-size:clamp(24px,2.6vw,40px);margin-top:.8em;transform:rotate(-2deg);transform-origin:0 50%}
 
 /* ── thread five: the what-if ── */
 .toy{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:center;margin-top:clamp(30px,6vh,70px)}
@@ -277,15 +267,6 @@ figure img{width:100%;height:auto}
 .toy .shout{margin-top:clamp(18px,4vh,46px)}
 
 /* ── the whole cloth ── */
-.wc-h .loud{font-size:clamp(46px,12.2vw,220px);line-height:1.05;margin-top:.1em}
-.wc-h .say{display:block;font-weight:750;font-size:clamp(18px,2.2vw,34px)}
-.line{position:relative;margin-top:clamp(30px,6vh,70px);overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-block:26px 40px}
-.line::-webkit-scrollbar{display:none}
-.line-in{display:flex;gap:clamp(16px,2.6vw,40px);padding-inline:var(--gut);width:max-content;min-width:100%;justify-content:space-between;position:relative;align-items:flex-start}
-.line-in::before{content:"";position:absolute;left:0;right:0;top:4px;height:4px;background:var(--ink);border-radius:2px;transform:rotate(-.25deg)}
-.peg{flex:none;width:clamp(150px,15.6vw,236px);transform-origin:50% 0;margin-top:calc(var(--d,0)*1px)}
-.peg::before{content:"";position:absolute;left:50%;top:-18px;width:13px;height:34px;margin-left:-6px;background:var(--orange);border:2px solid var(--ink);border-radius:3px;z-index:2}
-.peg:nth-child(2n){--d:26}.peg:nth-child(3n){--d:12}
 .credit{font-size:12.5px;letter-spacing:.04em;opacity:.7;margin-top:2.2em;font-variation-settings:'wdth' 108;max-width:60em}
 
 /* ── LOOMístas ── */
@@ -320,9 +301,6 @@ figure img{width:100%;height:auto}
 /* ── the knot ── */
 #knot{padding-bottom:clamp(60px,10vh,120px)}
 .kn{text-align:center}
-.kn-q .ser{text-wrap:balance;font-size:clamp(26px,3.7vw,62px);line-height:1.06;max-width:19em;margin-inline:auto}
-.kn-q .hand{font-size:clamp(28px,3.2vw,52px);line-height:1.05;margin-top:.5em;transform:rotate(-1.5deg)}
-.kn-q footer{justify-content:center;margin-top:1.4em}
 .kn-h{margin-top:clamp(60px,12vh,150px)}
 .kn-h .loud{font-size:clamp(40px,9.6vw,170px);line-height:1}
 .kn-s{font-size:clamp(28px,3.6vw,56px);transform:rotate(-2deg);margin-top:.1em}
@@ -343,15 +321,6 @@ figure img{width:100%;height:auto}
 .wall figcaption b{font-weight:850}
 .wall figcaption a{text-decoration:none}.wall figcaption a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
 
-/* ── LOOMístas: who is in the group chat ── */
-#pp-h .loud{font-size:clamp(40px,10vw,172px);line-height:1.05;margin-top:.12em}
-.cl-h{margin-top:clamp(14px,2vw,30px)}
-.crew-top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(20px,4vw,64px);align-items:center;margin-top:clamp(14px,2.4vh,26px)}
-.crew-top .say{font-size:clamp(20px,2.3vw,36px);line-height:1.22;max-width:21em}
-.crew-top .care{transform:rotate(1.6deg)}
-#people .wall figcaption{color:var(--ink)}
-.crew-end{font-size:clamp(24px,2.5vw,38px);color:var(--yellow);margin-top:clamp(20px,3.4vh,38px);transform:rotate(-1.5deg);transform-origin:0 50%}
-
 /* ── thread two: a line that gets lost ── */
 #tangle{display:block;width:100vw;margin-left:calc(50% - 50vw);height:auto;overflow:visible;margin-block:clamp(4px,1vh,14px)}
 #tangle path{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 1;stroke-dashoffset:1}
@@ -361,24 +330,51 @@ figure img{width:100%;height:auto}
 .found .ser{display:block;font-size:clamp(34px,5.6vw,100px);line-height:1.02;margin-top:.1em}
 #t-direction .offer{justify-content:center}
 
-.lens{margin-top:clamp(56px,9vh,110px)}
+/* ── creator events ── */
+#ev-h .loud{font-size:clamp(33px,5.5vw,98px)}
+.ev-t{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,4.4vw,72px);align-items:center;margin-top:clamp(18px,3.4vh,36px)}
+.ev-sum{display:flex;flex-wrap:wrap;align-items:center;gap:.24em .34em;font-family:var(--f-head);font-weight:700;text-transform:uppercase;letter-spacing:-.025em;font-size:clamp(20px,2.35vw,38px);line-height:1}
+.ev-sum span{background:var(--ink);color:var(--cream);padding:.3em .42em .24em;box-shadow:3px 4px 0 var(--cream);transform:rotate(-2deg)}
+.ev-sum span:nth-of-type(2){transform:rotate(1.6deg);background:var(--hot)}
+.ev-sum span:nth-of-type(3){transform:rotate(-1.2deg);background:var(--yellow);color:var(--ink);box-shadow:3px 4px 0 var(--ink)}
+.ev-sum i{font-style:normal}
 
-/* ── events: what you walk away with ── */
-.take{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,30px);margin-top:clamp(28px,5vh,56px);counter-reset:t}
-.take li{border-top:4px solid var(--ink);padding-top:.85em}
-.take b{display:block;font-family:var(--f-head);font-weight:700;text-transform:uppercase;letter-spacing:-.025em;font-size:clamp(20px,2.1vw,34px);line-height:1}
-.take span{display:block;font-weight:600;font-size:clamp(14px,1.1vw,17px);line-height:1.4;margin-top:.65em;max-width:17em}
-#events .lede{margin-top:1.3em}
-#events .sfc{margin-top:clamp(50px,9vh,110px)}
-.pr-after .say{font-size:clamp(19px,2.2vw,34px);max-width:25em;color:var(--cream)}
-.pr-after .credit{margin-top:1.2em}
+/* ── the campaigns: big pictures, one drop after the other ── */
+#campaigns{padding-block:0}
+.cppin{height:370vh;position:relative}
+.cpstage{--ch:calc(100svh - var(--bandpx,160px) - clamp(196px,29vh,290px));position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.cp-head{padding-top:clamp(54px,8.4vh,92px)}
+.cp-titles{position:relative;height:clamp(84px,13vh,140px);margin-top:clamp(8px,1.2vh,14px)}
+.cp-t{position:absolute;left:0;top:0;right:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:.1em 1.1em;opacity:0;transform:translateY(16px);transition:opacity .28s,transform .4s cubic-bezier(.2,.9,.3,1.2);pointer-events:none}
+.cp-t.on{opacity:1;transform:none}
+.cp-t h2{font-size:clamp(26px,4.4vw,78px);line-height:1;font-weight:700}
+.cp-t .loud{font-size:1.08em;line-height:1}
+.cp-t .hand{font-size:clamp(22px,2.3vw,38px);line-height:1;color:var(--yellow);transform:rotate(-1.5deg)}
+.cptrack{position:absolute;left:0;width:max-content;bottom:calc(var(--bandpx,160px) + 3.4vh);display:flex;align-items:flex-end;gap:clamp(60px,9vw,150px);padding-inline:max(var(--gut),calc(50vw - 670px + var(--gut))) 12vw;will-change:transform}
+.cp-g{flex:none;display:flex;align-items:flex-end;gap:clamp(10px,1.2vw,20px)}
+.cp-g img{flex:none;width:auto;height:calc(var(--ch)*var(--h));margin-left:calc(var(--mx)*3vw);transform:translateY(calc(var(--ch)*var(--y))) rotate(var(--r));box-shadow:5px 7px 0 var(--ink);background:var(--ink)}
+.cp-g img:nth-child(even){position:relative;z-index:1}
 
 /* ── play that works ── */
-.play-h{margin-top:clamp(50px,9vh,110px)}
+.play-h{margin-top:clamp(44px,8vh,96px)}
 .play-h .loud{display:block;font-size:clamp(40px,6.1vw,112px);line-height:1}
-.play{display:grid;grid-template-columns:minmax(0,1.79fr) minmax(0,.75fr);gap:clamp(14px,2vw,30px);align-items:start;margin-top:clamp(22px,4vh,44px)}
-.play video{width:100%;aspect-ratio:636/358;object-fit:cover;background:var(--ink)}
-.play figcaption{font-size:clamp(12px,1vw,15px);font-weight:600;line-height:1.35;padding:9px 3px 3px}
+.play{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2.4vw,40px);margin-top:clamp(20px,3.6vh,40px)}
+.play-by{font-size:clamp(22px,2.2vw,34px);margin-top:.8em;transform:rotate(-1.5deg);transform-origin:0 50%}
+.play-by a{text-decoration-thickness:2px;text-underline-offset:4px}
+.kn-who{justify-content:center;margin-top:26px}
+.kn .credit{margin-inline:auto;margin-top:clamp(26px,5vh,52px);max-width:52em}
+
+/* ── the hub, with company ── */
+.hub-top{display:grid;grid-template-columns:minmax(0,1.24fr) minmax(0,1fr);gap:clamp(16px,3vw,56px);align-items:center}
+.hub-t{display:flex;flex-direction:column;gap:clamp(8px,2vh,22px);min-width:0}
+.hub-p{position:relative;height:min(46vh,34vw)}
+.hub-p figure{position:absolute;width:auto;height:72%;padding:6px}
+.hub-p img{height:100%;width:auto;aspect-ratio:4/5;object-fit:cover}
+.hub-p figure:nth-child(1){left:0;top:0}
+.hub-p figure:nth-child(2){left:29%;top:28%;z-index:2}
+.hub-p figure:nth-child(3){right:0;top:2%}
+.cl-h{margin-top:clamp(14px,2vw,30px)}
+.lens h2{font-size:clamp(40px,6.6vw,112px);line-height:.9;margin-top:.25em}
 
 /* ── selvedge: where you are on the cloth ── */
 .selvedge{position:fixed;left:6px;top:50%;transform:translateY(-50%);z-index:8;display:flex;flex-direction:column;gap:3px;opacity:0;transition:opacity .4s;pointer-events:none}
@@ -464,7 +460,7 @@ figure img{width:100%;height:auto}
 @media (max-width:339px){ .htag-hint{display:none} }
 
 @media (max-width:900px){
-  .lens,.sfc,.toy,.play,.crew-top{grid-template-columns:1fr}
+  .lens,.toy{grid-template-columns:1fr}
   .log a{grid-template-columns:6.4em minmax(0,1fr)}
   .log .host{grid-column:2}.log .fmt{grid-column:2;text-align:left}
   .selvedge{display:none}
@@ -490,17 +486,37 @@ figure img{width:100%;height:auto}
   .lens-g{grid-template-columns:1fr 1fr}
   .lens-g figure:nth-child(3n+2){margin-top:0}.lens-g figure:nth-child(2n){margin-top:16%}
 }
+@media (max-width:900px){
+  .ev-t{grid-template-columns:1fr}
+}
 @media (max-width:700px){
   .wall{flex-wrap:wrap;gap:14px 12px}
   .wall>figure{flex:0 0 calc(50% - 6px)}
   .wall+.wall{margin-top:14px}
-  .wall:not(.ed-wall)>figure:nth-child(n+3){flex-basis:calc(33.33% - 8px)}
-  .wall:not(.ed-wall)>figure:nth-child(n+3) figcaption{font-size:10.5px;padding-inline:0;overflow-wrap:anywhere}
+  .ed-wall>figure:nth-child(3){display:none}
+  .ev-walls{display:flex;flex-wrap:wrap;gap:14px 12px;margin-top:28px;align-items:flex-start}
+  .ev-walls .wall{display:contents}
+  .ev-walls figure{flex:0 0 calc(33.33% - 8px)}
+  .ev-walls figure img{aspect-ratio:.8}
+  .ev-walls .wall:first-child figure:nth-child(-n+2){flex-basis:calc(50% - 6px)}
   .rt-i{display:none}
   .rt-v{width:56vw}
-  .ed-wall>figure:nth-child(3){display:none}
-  .take{grid-template-columns:1fr 1fr;gap:22px 16px}
   #tgb{stroke-width:11}#tga{stroke-width:6.5}
+  .ev-sum{font-size:18px}
+  .cpstage{--ch:calc(100svh - var(--bandpx,120px) - 250px)}
+  .cp-head{padding-top:66px}
+  .cp-titles{height:118px}
+  .cp-t{flex-direction:column;gap:.35em}
+  .cp-t h2{font-size:29px}
+  .cp-t .hand{font-size:23px}
+  .cptrack{gap:44px;padding-inline:18px 18vw}
+  .cp-g img{margin-left:0}
+  .hub-top{grid-template-columns:1fr;gap:14px}
+  .hub-p{height:min(23svh,190px);order:2}
+  .hub-p figure{height:86%}
+  .hub-p figure:nth-child(2){left:32%;top:14%}
+  .play{gap:9px}
+  .play figure{padding:4px}
 }
 @media (prefers-reduced-motion:reduce){ *{scroll-behavior:auto!important;transition-duration:.01s!important} .htag.tick .htag-b{animation:none} .cmap.in .cmap-list a{transition-delay:0s} }
 
@@ -532,8 +548,6 @@ figure img{width:100%;height:auto}
 .pr-line p{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.35em .7em}
 .pr-line .wide{font-size:clamp(18px,2.2vw,36px);color:var(--cream);text-shadow:2px 2px 0 #000}
 .pr-line .hand{font-size:clamp(21px,2.1vw,34px);background:var(--yellow);color:var(--ink);padding:2px 12px 4px;transform:rotate(-2.5deg);box-shadow:2px 2px 0 #000}
-.pr-after{padding-block:clamp(26px,5vh,56px) clamp(70px,12vh,140px)}
-.pr-after .credit{margin-top:0;color:var(--cream)}
 .prbox{position:fixed;inset:0;z-index:40;background:rgba(14,10,24,.93);display:grid;place-items:center;padding:clamp(14px,3vw,40px)}
 .prbox-in{position:relative;width:min(92vw,calc(84svh*16/9));aspect-ratio:16/9;background:#000;box-shadow:6px 8px 0 #000}
 .prbox video{width:100%;height:100%;object-fit:contain;background:#000}
@@ -631,61 +645,21 @@ figure img{width:100%;height:auto}
   <!-- ─────────────── the hub ─────────────── -->
   <section id="hub" class="band" data-weft="pink" data-name="the hub" data-says="who we are" data-land="1" aria-labelledby="hub-h">
     <div class="pin">
+      <div class="hub-top"><div class="hub-t">
       <p class="hand hub-pre">so we strung them all on one frame.</p>
       <h2 id="hub-h" class="hub-h"><span class="ser">Together,</span> <span class="loud fit">we're a hub.</span></h2>
       <p class="lede hub-l"><b>People make culture. Departments make decks.</b> So every brief gets its own warp: the strategist, the photographer, the illustrator, the director it actually needs. Pulled tight on one frame. Woven into one thing.</p>
+      </div>
+        <div class="hub-p">
+          <figure class="pic" style="--r:-4deg"><img src="a/party_77.webp" alt="LOOM’s birthday: a pink cake iced with the logo beside a tray of shots" width="741" height="927" loading="lazy" decoding="async"></figure>
+          <figure class="pic" style="--r:3deg"><img src="a/feta_06.webp" alt="An elderly man smiling with a cream Kalomiris tote, a young man leaning on his shoulder" width="741" height="927" loading="lazy" decoding="async"></figure>
+          <figure class="pic" style="--r:-2deg"><img src="a/party_81.webp" alt="Hands clinking cocktail glasses" width="741" height="927" loading="lazy" decoding="async"></figure>
+        </div>
+      </div>
       <div class="weave-mq" id="mq" role="img" aria-label="Your cultural translator. Your creative friend. Your designated driver. Your spirit guide.">
         <div class="mq-row" aria-hidden="true"><span>your cultural translator <i>✳</i> your creative friend <i>✳</i> your designated driver <i>✳</i> your spirit guide <i>✳</i> </span><span>your cultural translator <i>✳</i> your creative friend <i>✳</i> your designated driver <i>✳</i> your spirit guide <i>✳</i> </span><span>your cultural translator <i>✳</i> your creative friend <i>✳</i> your designated driver <i>✳</i> your spirit guide <i>✳</i> </span></div>
       </div>
       <p class="hand hub-go">keep scrolling — you're the shuttle now.</p>
-    </div>
-  </section>
-
-  <!-- ─────────────── LOOMístas: the people we make it with ─────────────── -->
-  <section id="people" class="band dark" data-weft="hot" data-name="LOOMistas" data-says="who we make it with" aria-labelledby="pp-h">
-    <div class="wrap">
-      <p class="eyebrow">who's on the frame</p>
-      <h2 id="pp-h"><span class="loud fit">LOOMístas</span></h2>
-      <div class="crew-top">
-        <p class="say">Illustrators, photographers, directors, animators, DJs, printers, strategists. We don't keep a roster. We keep a <span data-doodle="circle">group chat.</span></p>
-        <div class="care"><div class="k">LOOMista · LOOMistria (n.)</div><div class="v">Shows up. Stays unbothered. Backs the squad.</div><div class="s">see also: creative crush · OG · groupchat MVP</div></div>
-      </div>
-      <div class="wall">
-          <figure class="pic" style="--a:0.799;--r:-1.4deg"><img src="a/laiki_13.webp" alt="Portrait of an elderly man in a cap that says Greece, a tote on his shoulder" width="741" height="927" loading="lazy" decoding="async"><figcaption><b><a href="https://www.instagram.com/j.mantzas/" target="_blank" rel="noopener">@j.mantzas</a></b> shoots the portraits</figcaption></figure>
-          <figure class="pic" style="--a:0.75;--r:1.2deg"><img src="a/manifesto_3.webp" alt="Hand-drawn poster of the LOOM logo sitting on a scribbled table. Lettering: Together, we are a hub. Your cultural translator. Your creative friend. Your designated driver. Your spirit guide. Welcome to LOOM." width="695" height="927" loading="lazy" decoding="async"><figcaption><b><a href="https://www.instagram.com/iliminili/" target="_blank" rel="noopener">@iliminili</a></b> draws our whole world</figcaption></figure>
-          <figure class="pic" style="--a:.5625;--r:-1deg"><video muted loop playsinline preload="none" data-src="a/v_nap.mp4" poster="a/v_nap_p.webp" aria-label="Animation for LOOM turning two: art, music, fashion, writing, film, memes"></video><figcaption><b><a href="https://www.instagram.com/napan_studio/" target="_blank" rel="noopener">@napan_studio</a></b> makes it move</figcaption></figure>
-          <figure class="pic" style="--a:0.799;--r:1.6deg"><img src="a/kal_drop.webp" alt="A woman in a leather jacket with a blue shopping trolley outside an Athenian door, for Kalomiris" width="760" height="951" loading="lazy" decoding="async"><figcaption><b><a href="https://www.instagram.com/jokontaa/" target="_blank" rel="noopener">@jokontaa</a></b> shoots the campaigns</figcaption></figure>
-          <figure class="pic" style="--a:0.799;--r:-1.2deg"><img src="a/laiki_09.webp" alt="An older man lifting a bunch of red grapes at a market stall" width="741" height="927" loading="lazy" decoding="async"><figcaption><b><a href="https://www.instagram.com/j.mantzas/" target="_blank" rel="noopener">@j.mantzas</a></b> again. we can’t stop</figcaption></figure>
-      </div>
-      <div class="wall">
-          <figure class="pic" style="--a:0.8;--r:1.2deg"><img src="a/gg_faces.webp" alt="Golden Gym Faces: a woman in red gym clothes, hands on her forehead" width="760" height="950" loading="lazy" decoding="async"><figcaption><b><a href="https://www.instagram.com/dtzikas.film/" target="_blank" rel="noopener">@dtzikas.film</a></b> directs</figcaption></figure>
-          <figure class="pic" style="--a:0.75;--r:-1.4deg"><img src="a/manifesto_1.webp" alt="Hand-drawn poster of a wooden loom on pink and yellow. Lettering: LOOM began when someone noticed a loose thread on the fabric of culture, and pulled it." width="695" height="927" loading="lazy" decoding="async"><figcaption><b><a href="https://www.instagram.com/iliminili/" target="_blank" rel="noopener">@iliminili</a></b> one more, for the wall</figcaption></figure>
-          <figure class="pic" style="--a:0.799;--r:1deg"><img src="a/feta_06.webp" alt="An elderly man smiling with a cream Kalomiris tote, a young man leaning on his shoulder" width="741" height="927" loading="lazy" decoding="async"><figcaption><b><a href="https://www.instagram.com/j.mantzas/" target="_blank" rel="noopener">@j.mantzas</a></b> last one, promise</figcaption></figure>
-          <figure class="pic" style="--a:0.8;--r:-1deg"><img src="a/kal_tote.webp" alt="A hand holding a black tote that reads φεταλόβερ, spring onions sticking out" width="760" height="950" loading="lazy" decoding="async"><figcaption><b><a href="https://www.instagram.com/inkspit_rats/" target="_blank" rel="noopener">@inkspit_rats</a></b> make the totes</figcaption></figure>
-          <figure class="pic" style="--a:0.799;--r:1.5deg"><img src="a/bts_27.webp" alt="Backstage in black and white: a woman walking through the market with a Kalomiris tote" width="741" height="927" loading="lazy" decoding="async"><figcaption><b><a href="https://www.instagram.com/nikos_sera/" target="_blank" rel="noopener">@nikos_sera</a></b> directs the backstage</figcaption></figure>
-      </div>
-      <p class="hand crew-end">two years old. big feelings. still becoming.</p>
-    </div>
-  </section>
-
-  <!-- ─────────────── got loomed ─────────────── -->
-  <section id="clients" class="band" data-weft="yellow" data-name="got loomed" data-says="clients, so far" aria-labelledby="cl-h">
-    <div class="wrap">
-      <p class="eyebrow">clients, so far</p>
-      <h2 id="cl-h" class="cl-h"><span class="loud fit">got loomed</span> <span class="hand">(you'd be in good company)</span></h2>
-      <ul class="rack" id="rack">
-        <li>Tsakiris Mallas</li><li>Levi's</li><li lang="el">Τυροκομείο Καλομοίρης</li><li>L'Oréal</li><li>Athens College</li><li>Sinsay</li>
-        <li>Golden Gym</li><li>FAOS</li><li>The Tidy Guru</li><li>Golden Gym Run Club</li><li>Sun of a Beach</li><li>Blue Sails</li>
-        <li>Rom Com</li><li>mimi bar Athens</li><li>Livewise</li><li>Fresh Line</li><li>Kaya Healgram</li><li>Venture Garden</li>
-        <li>Alba Hub for Entrepreneurship &amp; Development</li><li>Plinthos Architects</li><li lang="el" style="text-transform:none">μάιμέτσοβο</li><li>Uplodio</li><li>Tierra</li>
-      </ul>
-      <div class="wall">
-          <figure class="pic" style="--a:0.75;--r:-1.4deg"><img src="a/par_eiffel.webp" alt="A creator in a gold dress sitting on a wall at night, the Eiffel Tower lit behind her" width="760" height="1013" loading="lazy" decoding="async"><figcaption><b>Tsakiris Mallas</b> in Paris</figcaption></figure>
-          <figure class="pic" style="--a:0.75;--r:1.3deg"><img src="a/faos_despina.webp" alt="A woman in a beige coat laughing and lifting her sunglasses in front of a wall of frames" width="760" height="1014" loading="lazy" decoding="async"><figcaption><b>FAOS</b> at the wrapping party</figcaption></figure>
-          <figure class="pic" style="--a:0.75;--r:-1deg"><img src="a/kal_mirror.webp" alt="Two people with a φεταλόβερ tote, seen in the wing mirror of a van" width="760" height="1014" loading="lazy" decoding="async"><figcaption><b>Kalomiris</b>, φεταλόβερ on the road</figcaption></figure>
-          <figure class="pic" style="--a:0.75;--r:1.6deg"><img src="a/sin_hat.webp" alt="A creator in a straw hat and a New York t-shirt, eyes hidden under the brim" width="760" height="1013" loading="lazy" decoding="async"><figcaption><b>Sinsay</b>, Summer Fruit Club</figcaption></figure>
-          <figure class="pic" style="--a:0.75;--r:-1.2deg"><img src="a/ggrun_1.webp" alt="Three runners in sunglasses laughing at sunset" width="760" height="1014" loading="lazy" decoding="async"><figcaption><b>Golden Gym</b> Run Club</figcaption></figure>
-      </div>
     </div>
   </section>
 
@@ -696,9 +670,9 @@ figure img{width:100%;height:auto}
       <h2 id="five-h" class="five-h"><span class="wide">Five threads.</span><span class="say">Take one. Take all five. They hold <span data-doodle="underline">better together.</span></span></h2>
       <ol class="yarns" id="yarns">
         <li style="--c:var(--teal)"><a href="#t-question"><b>the question</b><i>cultural analysis &amp; market research</i></a></li>
-        <li style="--c:var(--yellow)"><a href="#t-direction"><b>the direction</b><i>creative consulting</i></a></li>
-        <li style="--c:var(--pink)"><a href="#t-story"><b>the story</b><i>creative content &amp; storytelling</i></a></li>
         <li style="--c:var(--orange)"><a href="#t-room"><b>the room</b><i>PR &amp; cultural communication</i></a></li>
+        <li style="--c:var(--pink)"><a href="#t-story"><b>the story</b><i>creative content &amp; storytelling</i></a></li>
+        <li style="--c:var(--yellow)"><a href="#t-direction"><b>the direction</b><i>creative consulting</i></a></li>
         <li style="--c:var(--lime)"><a href="#t-whatif"><b>the what-if</b><i>creative lab projects</i></a></li>
       </ol>
     </div>
@@ -757,77 +731,10 @@ figure img{width:100%;height:auto}
     </div>
   </section>
 
-  <!-- ─────────────── thread two: the direction ─────────────── -->
-  <section id="t-direction" class="band thread" data-weft="yellow" data-name="the direction" data-says="creative consulting" aria-labelledby="td-h">
-    <header class="th wrap">
-      <p class="eyebrow"><span class="spool"></span>thread two — creative consulting</p>
-      <h2 id="td-h"><span class="ser">Every brand gets lost</span> <span class="loud">sometimes.</span></h2>
-      <p class="hand role">aka your spirit guide</p>
-    </header>
-    <div class="wrap">
-      <svg id="tangle" viewBox="0 0 1200 330" aria-hidden="true"><path id="tgb" pathLength="1"/><path id="tga" pathLength="1"/></svg>
-      <p class="found"><span class="loud">Relevant. Bold.</span> <span class="ser">Still you.</span></p>
-      <ul class="offer">
-        <li>Creative direction</li>
-        <li>Brand vision</li>
-        <li>Cultural positioning</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ─────────────── thread three: the story ─────────────── -->
-  <section id="t-story" class="band thread" data-weft="pink" data-name="the story" data-says="creative content &amp; storytelling" aria-labelledby="ts-h">
-    <header class="th wrap">
-      <p class="eyebrow"><span class="spool"></span>thread three — creative content &amp; storytelling</p>
-      <h2 id="ts-h"><span class="ser">The friend with taste</span> <span class="loud">and a film crew.</span></h2>
-      <p class="hand role">aka your creative friend</p>
-    </header>
-    <div class="fspin" id="fspin">
-      <div class="fsstage">
-        <p class="fs-big" id="fsbig" aria-hidden="true">scroll-stopping</p>
-        <div class="fstrack" id="fstrack">
-          <figure class="reel" style="--r:-2deg"><video muted loop playsinline preload="none" data-src="a/v_gg4.mp4" poster="a/v_gg4_p.webp" aria-label="Golden Gym"></video><figcaption><b>Golden Gym</b> — “Faces”, the new ones. Real members, real trainers. Directed by @dtzikas.film.</figcaption></figure>
-          <figure class="reel" style="--r:1.5deg"><video muted loop playsinline preload="none" data-src="a/v_kal1.mp4" poster="a/v_kal1_p.webp" aria-label="Kalomiris"></video><figcaption><b>Kalomiris</b> — <span lang="el">φεταλόβερ</span>, the campaign. The totes go shopping.</figcaption></figure>
-          <figure class="reel" style="--r:-1deg"><video muted loop playsinline preload="none" data-src="a/v_sb2.mp4" poster="a/v_sb2_p.webp" aria-label="Sun of a Beach"></video><figcaption><b>Sun of a Beach</b> — unboxing the Forever Collection.</figcaption></figure>
-          <figure class="reel" style="--r:2.2deg"><video muted loop playsinline preload="none" data-src="a/v_fa1.mp4" poster="a/v_fa1_p.webp" aria-label="FAOS"></video><figcaption><b>FAOS</b> — this is your sign to wrap the presents.</figcaption></figure>
-          <figure class="reel" style="--r:-2.2deg"><video muted loop playsinline preload="none" data-src="a/v_tm3.mp4" poster="a/v_tm3_p.webp" aria-label="Tsakiris Mallas"></video><figcaption><b>Tsakiris Mallas</b> — on the shop floor, mic in hand.</figcaption></figure>
-          <figure class="reel" style="--r:1deg"><video muted loop playsinline preload="none" data-src="a/v_si1.mp4" poster="a/v_si1_p.webp" aria-label="Sinsay"></video><figcaption><b>Sinsay</b> — backstage at the Summer Fruit Club.</figcaption></figure>
-          <figure class="reel" style="--r:-1.5deg"><video muted loop playsinline preload="none" data-src="a/v_bs3.mp4" poster="a/v_bs3_p.webp" aria-label="Blue Sails"></video><figcaption><b>Blue Sails</b> — 9am, 12pm, 4pm, 8pm.</figcaption></figure>
-          <figure class="reel" style="--r:2deg"><video muted loop playsinline preload="none" data-src="a/v_gg3.mp4" poster="a/v_gg3_p.webp" aria-label="Golden Gym"></video><figcaption><b>Golden Gym</b> — what do you think bro is listening to?</figcaption></figure>
-          <figure class="reel" style="--r:-1deg"><video muted loop playsinline preload="none" data-src="a/v_rc2.mp4" poster="a/v_rc2_p.webp" aria-label="Rom Com"></video><figcaption><b>Rom Com</b> — pov: you just found the cutest photobooth in Athens.</figcaption></figure>
-          <div class="fs-end"><p class="hand">see?</p><p class="ser">You stopped scrolling.</p></div>
-        </div>
-        <p class="fs-sub"><span class="say">Reels, films, stills, UGC, the long cut.</span> <span class="hand">whatever makes a thumb stop.</span></p>
-      </div>
-    </div>
-    <div class="wrap after">
-      <ul class="offer">
-        <li>Campaign visual direction</li>
-        <li>UGC management &amp; direction</li>
-      </ul>
-      <div class="lens">
-        <div class="lens-t">
-          <p class="eyebrow">and then there's</p>
-          <h3 class="wide"><span data-doodle="scribble">LOOM LENS</span></h3>
-          <p class="say">Every shoot gets two cuts. The polished one you hired us for. And ours: how it actually felt.</p>
-          <p class="hand">a mini campaign inside the campaign.</p>
-        </div>
-        <div class="lens-g">
-          <figure class="jq" data-paper="pink" style="--r:-2deg"><img src="a/bts_21.webp" alt="Backstage in black and white: a model biting into fruit at a street market stall" width="741" height="927" loading="lazy" decoding="async"></figure>
-          <figure class="jq" data-paper="pink" style="--r:1.5deg"><img src="a/ggrun_7.webp" alt="A runner making a peace sign, a dog on a lead beside her" width="760" height="950" loading="lazy" decoding="async"></figure>
-          <figure class="jq" data-paper="pink" style="--r:-1deg"><img src="a/laiki_16.webp" alt="A hand holding up a peach in the sun" width="741" height="927" loading="lazy" decoding="async"></figure>
-          <figure class="jq" data-paper="pink" style="--r:2deg"><img src="a/laiki_14.webp" alt="A dog on a pink lead, seen from above" width="741" height="927" loading="lazy" decoding="async"></figure>
-          <figure class="jq" data-paper="pink" style="--r:-2.5deg"><img src="a/ggrun_4.webp" alt="Backstage in black and white: two runners jumping and laughing" width="760" height="950" loading="lazy" decoding="async"></figure>
-          <figure class="jq" data-paper="pink" style="--r:1deg"><img src="a/laiki_18.webp" alt="A hand picking figs from punnets on a white tablecloth" width="741" height="927" loading="lazy" decoding="async"></figure>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ─────────────── thread four: the room ─────────────── -->
+  <!-- ─────────────── thread two: the room ─────────────── -->
   <section id="t-room" class="band thread" data-weft="orange" data-name="the room" data-says="PR &amp; cultural communication" aria-labelledby="tr-h">
     <header class="th wrap">
-      <p class="eyebrow"><span class="spool"></span>thread four — PR &amp; cultural communication</p>
+      <p class="eyebrow"><span class="spool"></span>thread two — PR &amp; cultural communication</p>
       <h2 id="tr-h"><span class="ser">We throw the party</span> <span class="loud">and drive you home.</span></h2>
       <p class="hand role">aka your designated driver</p>
     </header>
@@ -863,22 +770,22 @@ figure img{width:100%;height:auto}
   <!-- ─────────────── Tsakiris Mallas takes Paris ─────────────── -->
   <section id="paris" class="band dark" data-weft="night" data-name="takes Paris" data-says="Tsakiris Mallas, the PR trip" aria-labelledby="pr-h">
     <div class="prpin" id="prpin">
-      <div class="prstage" id="prstage">
+      <div class="prstage is-night" id="prstage">
         <div class="pr-fog" aria-hidden="true"></div>
         <div class="pr-top">
           <h2 id="pr-h" class="pr-h"><span class="tight pr-brand">Tsakiris Mallas</span><span class="hand pr-takes">takes Paris</span></h2>
         </div>
         <figure class="prscreen" id="prscreen" tabindex="0" role="button" aria-label="Watch the film with sound">
           <div class="prvids">
-            <video muted playsinline preload="none" data-pr="a/pr_jour.mp4" data-prs="a/pr_jour_s.mp4" poster="a/pr_jour_p.webp" aria-label="Paris by day: the creators on the street and at an illustration workshop" class="on"></video>
-            <video muted playsinline preload="none" data-pr="a/pr_iconique.mp4" data-prs="a/pr_iconique_s.mp4" poster="a/pr_iconique_p.webp" aria-label="Kate and Alexandra at night by the Louvre"></video>
+            <video muted playsinline preload="none" data-pr="a/pr_iconique.mp4" data-prs="a/pr_iconique_s.mp4" poster="a/pr_iconique_p.webp" aria-label="Kate and Alexandra at night by the Louvre" class="on"></video>
+            <video muted playsinline preload="none" data-pr="a/pr_jour.mp4" data-prs="a/pr_jour_s.mp4" poster="a/pr_jour_p.webp" aria-label="Paris by day: the creators on the street and at an illustration workshop"></video>
             <video muted playsinline preload="none" data-pr="a/pr_camera.mp4" data-prs="a/pr_camera_s.mp4" poster="a/pr_camera_p.webp" aria-label="Place Vendôme at night: the creators, the boots, a YOU, ME, TSAKIRIS MALLAS, PARIS tote"></video>
           </div>
           <p class="pr-n" aria-hidden="true"><b>1</b> / 3</p>
           <p class="hand pr-tap" aria-hidden="true">tap for sound</p>
           <figcaption class="pr-caps">
-          <p class="hand on">un peu de Paris, beaucoup de Tsakiris Mallas</p>
-          <p class="hand">iconique. Kate &amp; Alexandra</p>
+          <p class="hand on">iconique. Kate &amp; Alexandra</p>
+          <p class="hand">un peu de Paris, beaucoup de Tsakiris Mallas</p>
           <p class="hand">all we know is how it makes us feel when the camera’s on.</p>
           </figcaption>
         </figure>
@@ -886,10 +793,6 @@ figure img{width:100%;height:auto}
           <p><b class="wide">Paris, our cut.</b> <span class="hand">how it actually felt.</span></p>
         </div>
       </div>
-    </div>
-    <div class="wrap pr-after">
-      <p class="say">The strategy and the idea came from us. We brought them to life together with the Tsakiris Mallas PR team.</p>
-      <p class="credit">On the trip: Despina, Alexandra, Sia, Kate &amp; Theodora. The films: LOOM’s own cut.</p>
     </div>
     <div class="prbox" id="prbox" hidden>
       <div class="prbox-in">
@@ -899,43 +802,155 @@ figure img{width:100%;height:auto}
     </div>
   </section>
 
-  <!-- ─────────────── the events: PR, content and campaign in one go ─────────────── -->
-  <section id="events" class="band" data-weft="orange" data-name="the events" data-says="PR, content and campaign in one go" aria-labelledby="ev-h">
+  <!-- ─────────────── creator events: PR, content and campaign in one go ─────────────── -->
+  <section id="events" class="band" data-weft="orange" data-name="creator events" data-says="PR, content and campaign in one go" aria-labelledby="ev-h">
     <div class="th wrap">
-      <p class="eyebrow">creator events</p>
-      <h2 id="ev-h"><span class="ser">An event is a whole campaign</span> <span class="loud">with snacks.</span></h2>
-      <p class="lede"><b>PR, content and campaign, all in one go.</b> We find the idea, set the room and invite the creators who fit. While they're having an actually good time, we shoot everything.</p>
-      <ul class="take">
-        <li><b>Your photos</b><span>editorial ones, made for your next campaign.</span></li>
-        <li><b>Your reels</b><span>shot on the day, with the creators in them.</span></li>
-        <li><b>Their stories</b><span>told by them, on their own profiles.</span></li>
-        <li><b>Their people</b><span>who now know exactly where you are.</span></li>
-      </ul>
-      <div class="sfc">
-        <div class="sfc-pics">
-          <figure class="pic" style="--r:-3deg"><img src="a/sfc_29.webp" alt="Summer Fruit Club 1, a collage for Sinsay: sunglasses, flowers, pineapples" width="695" height="927" loading="lazy" decoding="async"></figure>
-          <figure class="pic" style="--r:2.5deg"><img src="a/sfc_39.webp" alt="Summer Fruit Club 2, a collage for Sinsay: a creator holding a moodboard, lemons, straw hats" width="695" height="927" loading="lazy" decoding="async"></figure>
-          <figure class="jq" data-paper="orange" style="--r:-1.5deg"><img src="a/sfc_38.webp" alt="Two creators posing outside a Sinsay store by a picnic table" width="618" height="927" loading="lazy" decoding="async"></figure>
-        </div>
-        <div class="sfc-t">
-          <p class="eyebrow">Sinsay · Summer Fruit Club</p>
-          <h3><span class="ser">One collection.</span> <span class="wide"><span data-doodle="underline2">Two parties.</span></span></h3>
-          <p class="lede">A new summer line turned into two PR experiences in two locations, in-store picnic included. Every invite, RSVP and creator ran through one system, with our friends at Reach. One of the first activations in Greece to work this way.</p>
-          <p class="hand">we know all the tea. it dies with us.</p>
-        </div>
+      <h2 id="ev-h"><span class="ser">Creator events.</span> <span class="loud">Campaigns with snacks.</span></h2>
+      <div class="ev-t">
+        <p class="ev-sum"><span>PR</span><i>+</i><span>content</span><i>+</i><span>campaign</span></p>
+        <p class="lede">We find the idea, set the room and invite the creators who fit. They have an actually good time, we shoot all of it, and you leave with everything at once: photos for your next campaign, reels with the creators in them, their own stories on their own profiles.</p>
       </div>
-      <div class="wall">
-          <figure class="pic" style="--a:0.799;--r:-1.2deg"><img src="a/kal_open.webp" alt="A crowd outside the lit Kalomiris shop on opening night" width="760" height="951" loading="lazy" decoding="async"><figcaption><b>Kalomiris</b>, the Athens opening</figcaption></figure>
-          <figure class="pic" style="--a:0.8;--r:1.4deg"><img src="a/faos_party.webp" alt="A man in sunglasses laughing under the FAOS logo while someone films him on a phone" width="760" height="950" loading="lazy" decoding="async"><figcaption><b>FAOS</b>, the Christmas Wrapping Party</figcaption></figure>
-          <figure class="pic" style="--a:0.663;--r:-1deg"><img src="a/sin_laugh.webp" alt="Two creators laughing at a picnic table on a terrace" width="760" height="1146" loading="lazy" decoding="async"><figcaption><b>Sinsay</b>, Summer Fruit Club 1</figcaption></figure>
-          <figure class="pic" style="--a:0.8;--r:1.2deg"><img src="a/ggrun_3.webp" alt="A group of runners at the Olympic stadium grounds in Athens, late sun" width="760" height="950" loading="lazy" decoding="async"><figcaption><b>Golden Gym</b>, the Run Club</figcaption></figure>
-          <figure class="pic" style="--a:0.8;--r:-1.5deg"><img src="a/kal_wine.webp" alt="A woman in glasses with a glass of wine at a candlelit table" width="760" height="950" loading="lazy" decoding="async"><figcaption><b>Kalomiris</b> × Glug Glug, wine &amp; cheese</figcaption></figure>
+      <div class="ev-walls">
+        <div class="wall">
+          <figure class="pic" style="--a:0.8;--r:-1.2deg"><img src="a/ev_faos1.webp" alt="Creators leaning over a table of FAOS presents, filming on their phones" width="760" height="950" loading="lazy" decoding="async"></figure>
+          <figure class="pic" style="--a:0.669;--r:1.3deg"><img src="a/ev_sin1.webp" alt="Creators around a picnic table with a checked cloth on a terrace, for Sinsay" width="593" height="887" loading="lazy" decoding="async"></figure>
+          <figure class="pic" style="--a:0.8;--r:-0.9deg"><img src="a/ev_kal1.webp" alt="Two women with candles over a plate of cheese and glasses of wine, for Kalomiris" width="760" height="950" loading="lazy" decoding="async"></figure>
+          <figure class="pic" style="--a:0.8;--r:1.5deg"><img src="a/ev_faos3.webp" alt="A man in sunglasses laughing under the FAOS logo while someone films him" width="760" height="950" loading="lazy" decoding="async"></figure>
+        </div>
+        <div class="wall">
+          <figure class="pic" style="--a:0.799;--r:1.1deg"><img src="a/ev_kal2.webp" alt="A crowd outside the lit Kalomiris shop on opening night" width="760" height="951" loading="lazy" decoding="async"></figure>
+          <figure class="pic" style="--a:0.8;--r:-1.3deg"><img src="a/ev_faos2.webp" alt="A creator at night holding a wrapped FAOS present" width="760" height="950" loading="lazy" decoding="async"></figure>
+          <figure class="pic" style="--a:0.665;--r:1deg"><img src="a/ev_sin2.webp" alt="Hands holding prints over a table set for a picnic inside a Sinsay store" width="760" height="1143" loading="lazy" decoding="async"></figure>
+          <figure class="pic" style="--a:0.663;--r:-1.4deg"><img src="a/ev_sin3.webp" alt="Two creators laughing at a picnic table, for Sinsay" width="760" height="1146" loading="lazy" decoding="async"></figure>
+        </div>
       </div>
       <ul class="offer">
         <li>Creative PR events</li>
         <li>Creator &amp; influencer marketing</li>
         <li>Brand placement in earned media</li>
         <li>Press kit development</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ─────────────── thread three: the story ─────────────── -->
+  <section id="t-story" class="band thread" data-weft="pink" data-name="the story" data-says="creative content &amp; storytelling" aria-labelledby="ts-h">
+    <header class="th wrap">
+      <p class="eyebrow"><span class="spool"></span>thread three — creative content &amp; storytelling</p>
+      <h2 id="ts-h"><span class="ser">The friend with taste</span> <span class="loud">and a film crew.</span></h2>
+      <p class="hand role">aka your creative friend</p>
+    </header>
+    <div class="fspin" id="fspin">
+      <div class="fsstage">
+        <p class="fs-big" id="fsbig" aria-hidden="true">scroll-stopping</p>
+        <div class="fstrack" id="fstrack">
+          <figure class="reel" style="--r:-2deg"><video muted loop playsinline preload="none" data-src="a/v_gg4.mp4" poster="a/v_gg4_p.webp" aria-label="Golden Gym"></video><figcaption><b>Golden Gym</b> — “Faces”, the new ones. Real members, real trainers. Directed by @dtzikas.film.</figcaption></figure>
+          <figure class="reel" style="--r:1.5deg"><video muted loop playsinline preload="none" data-src="a/v_kal1.mp4" poster="a/v_kal1_p.webp" aria-label="Kalomiris"></video><figcaption><b>Kalomiris</b> — <span lang="el">φεταλόβερ</span>, the campaign. The totes go shopping.</figcaption></figure>
+          <figure class="reel" style="--r:-1deg"><video muted loop playsinline preload="none" data-src="a/v_sb2.mp4" poster="a/v_sb2_p.webp" aria-label="Sun of a Beach"></video><figcaption><b>Sun of a Beach</b> — unboxing the Forever Collection.</figcaption></figure>
+          <figure class="reel" style="--r:2.2deg"><video muted loop playsinline preload="none" data-src="a/v_fa1.mp4" poster="a/v_fa1_p.webp" aria-label="FAOS"></video><figcaption><b>FAOS</b> — this is your sign to wrap the presents.</figcaption></figure>
+          <figure class="reel" style="--r:-2.2deg"><video muted loop playsinline preload="none" data-src="a/v_tm3.mp4" poster="a/v_tm3_p.webp" aria-label="Tsakiris Mallas"></video><figcaption><b>Tsakiris Mallas</b> — on the shop floor, mic in hand.</figcaption></figure>
+          <figure class="reel" style="--r:1deg"><video muted loop playsinline preload="none" data-src="a/v_si1.mp4" poster="a/v_si1_p.webp" aria-label="Sinsay"></video><figcaption><b>Sinsay</b> — backstage at the Summer Fruit Club.</figcaption></figure>
+          <figure class="reel" style="--r:-1.5deg"><video muted loop playsinline preload="none" data-src="a/v_bs3.mp4" poster="a/v_bs3_p.webp" aria-label="Blue Sails"></video><figcaption><b>Blue Sails</b> — 9am, 12pm, 4pm, 8pm.</figcaption></figure>
+          <figure class="reel" style="--r:2deg"><video muted loop playsinline preload="none" data-src="a/v_gg3.mp4" poster="a/v_gg3_p.webp" aria-label="Golden Gym"></video><figcaption><b>Golden Gym</b> — what do you think bro is listening to?</figcaption></figure>
+          <figure class="reel" style="--r:-1deg"><video muted loop playsinline preload="none" data-src="a/v_rc2.mp4" poster="a/v_rc2_p.webp" aria-label="Rom Com"></video><figcaption><b>Rom Com</b> — pov: you just found the cutest photobooth in Athens.</figcaption></figure>
+          <div class="fs-end"><p class="hand">see?</p><p class="ser">You stopped scrolling.</p></div>
+        </div>
+        <p class="fs-sub"><span class="say">Reels, films, stills, UGC, the long cut.</span> <span class="hand">whatever makes a thumb stop.</span></p>
+      </div>
+    </div>
+    <div class="wrap after">
+      <ul class="offer">
+        <li>Campaign visual direction</li>
+        <li>UGC management &amp; direction</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ─────────────── the campaigns ─────────────── -->
+  <section id="campaigns" class="band dark" data-weft="hot" data-name="the campaigns" data-says="idea, shoot, merch, all of it" aria-label="The campaigns">
+    <div class="cppin" id="cppin">
+      <div class="cpstage">
+        <div class="cp-head wrap">
+          <p class="eyebrow">the campaigns</p>
+          <div class="cp-titles" id="cptitles">
+            <div class="cp-t on"><h2><span class="ser">Tsakiris Mallas × Blue Sails</span></h2><p class="hand">one catamaran, a lot of sandals.</p></div>
+            <div class="cp-t"><h2><span class="loud" lang="el">φεταλόβερ</span></h2><p class="hand">for Kalomiris. the idea, the shoot, the merch. all of it.</p></div>
+            <div class="cp-t"><h2><span class="ser">Golden Gym Faces</span></h2><p class="hand">the people who actually train there.</p></div>
+            <div class="cp-t"><h2><span class="ser">Summer Fruit Club</span></h2><p class="hand">for Sinsay. one collection, two parties.</p></div>
+            <div class="cp-t"><h2><span class="ser">Kalomiris FW25</span></h2><p class="hand">an Athenian campaign drop.</p></div>
+          </div>
+        </div>
+        <div class="cptrack" id="cptrack">
+        <div class="cp-g">
+          <img style="--h:1;--r:-1deg;--mx:0;--y:0" src="a/tm_7757.webp" alt="A model in a red swimsuit leaning back on the boom of a catamaran, sandals in hand" width="693" height="1040" loading="lazy" decoding="async">
+          <img style="--h:0.62;--r:2.5deg;--mx:-0.5;--y:-0.12" src="a/tm_7750.webp" alt="Tan leather Tsakiris Mallas slides on the net of a catamaran, dark sea below" width="693" height="1040" loading="lazy" decoding="async">
+          <img style="--h:0.92;--r:-0.8deg;--mx:0.3;--y:0" src="a/tm_7736.webp" alt="A model in a leopard bikini and white trousers on deck, slides in hand" width="693" height="1040" loading="lazy" decoding="async">
+          <img style="--h:0.7;--r:1.6deg;--mx:-0.3;--y:0" src="a/tm_7748.webp" alt="A Tsakiris Mallas box, slides and a raffia clutch on the deck" width="693" height="1040" loading="lazy" decoding="async">
+        </div>
+        <div class="cp-g">
+          <img style="--h:0.94;--r:-1.4deg;--mx:0;--y:0" src="a/feta_01.webp" alt="An elderly man in a Greece cap at the street market, carrying an illustrated Kalomiris tote" width="741" height="927" loading="lazy" decoding="async">
+          <img style="--h:0.7;--r:2deg;--mx:-0.4;--y:-0.1" src="a/feta_tote.webp" alt="The illustrated Kalomiris tote, held up against a red pick-up" width="831" height="1040" loading="lazy" decoding="async">
+          <img style="--h:1;--r:-0.6deg;--mx:0.3;--y:0" src="a/kal_truck.webp" alt="A young man with a black Kalomiris tote in front of a blue truck" width="749" height="1040" loading="lazy" decoding="async">
+          <img style="--h:0.66;--r:1.8deg;--mx:-0.4;--y:0" src="a/feta_05.webp" alt="Close-up of a black tote bag lettered with the word φεταλόβερ" width="741" height="927" loading="lazy" decoding="async">
+          <img style="--h:0.9;--r:-1.2deg;--mx:0.3;--y:0" src="a/kal_couple.webp" alt="A couple outside the Kalomiris shop with a φεταλόβερ tote and sunflowers" width="749" height="1040" loading="lazy" decoding="async">
+        </div>
+        <div class="cp-g">
+          <img style="--h:0.95;--r:1deg;--mx:0;--y:0" src="a/ggf_1.webp" alt="Golden Gym Faces: a woman in red gym clothes, hands on her forehead" width="749" height="1040" loading="lazy" decoding="async">
+          <img style="--h:0.72;--r:-2deg;--mx:-0.4;--y:-0.1" src="a/ggf_2.webp" alt="A man flexing in a white tank top, text: our everyday champions" width="749" height="1040" loading="lazy" decoding="async">
+          <img style="--h:1;--r:0.8deg;--mx:0.3;--y:0" src="a/ggf_3.webp" alt="Close-up portrait of a woman in red, text: your goals" width="749" height="1040" loading="lazy" decoding="async">
+          <img style="--h:0.7;--r:-1.6deg;--mx:-0.3;--y:0" src="a/ggf_4.webp" alt="A young man flexing in a white tank top, text: our everyday champions" width="749" height="1040" loading="lazy" decoding="async">
+        </div>
+        <div class="cp-g">
+          <img style="--h:0.95;--r:-1.5deg;--mx:0;--y:0" src="a/sfc_29.webp" alt="Summer Fruit Club 1, a collage for Sinsay: sunglasses, flowers, pineapples" width="695" height="927" loading="lazy" decoding="async">
+          <img style="--h:0.74;--r:2deg;--mx:-0.3;--y:-0.08" src="a/sin_hat.webp" alt="A creator in a straw hat and a New York t-shirt, eyes hidden under the brim" width="780" height="1040" loading="lazy" decoding="async">
+          <img style="--h:1;--r:-0.6deg;--mx:0.2;--y:0" src="a/sfc_39.webp" alt="Summer Fruit Club 2, a collage for Sinsay: a creator holding a moodboard, lemons, straw hats" width="695" height="927" loading="lazy" decoding="async">
+        </div>
+        <div class="cp-g">
+          <img style="--h:1;--r:0.8deg;--mx:0;--y:0" src="a/kal_fw1.webp" alt="A woman in a leather jacket with a blue shopping trolley outside an Athenian door" width="831" height="1040" loading="lazy" decoding="async">
+          <img style="--h:0.76;--r:-1.6deg;--mx:-0.3;--y:-0.08" src="a/kal_fw2.webp" alt="Two men laughing over wine against a red wall" width="831" height="1040" loading="lazy" decoding="async">
+          <img style="--h:0.92;--r:1.2deg;--mx:0.3;--y:0" src="a/kal_fw5.webp" alt="Two men laughing at a night table with a checked tablecloth and a bottle of wine" width="831" height="1040" loading="lazy" decoding="async">
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────── LOOM LENS ─────────────── -->
+  <section id="lens" class="band" data-weft="pink" data-name="LOOM LENS" data-says="a mini campaign inside the campaign" aria-labelledby="ln-h">
+    <div class="wrap">
+      <div class="lens">
+        <div class="lens-t">
+          <p class="eyebrow">and then there's</p>
+          <h2 id="ln-h" class="wide"><span data-doodle="scribble">LOOM LENS</span></h2>
+          <p class="say">Every shoot gets two cuts. The polished one you hired us for. And ours: how it actually felt.</p>
+          <p class="hand">a mini campaign inside the campaign.</p>
+        </div>
+        <div class="lens-g">
+          <figure class="jq" data-paper="pink" style="--r:-1.6deg"><img src="a/lens_gg1.webp" alt="Backstage at Golden Gym in three frames: the crew talking the shot through" width="760" height="950" loading="lazy" decoding="async"></figure>
+          <figure class="jq" data-paper="pink" style="--r:1.4deg"><img src="a/bts_27.webp" alt="Backstage in black and white: a woman walking through the market with a Kalomiris tote" width="741" height="927" loading="lazy" decoding="async"></figure>
+          <figure class="jq" data-paper="pink" style="--r:-1deg"><img src="a/ggrun_1.webp" alt="Runners in sunglasses laughing at sunset, Golden Gym Run Club" width="760" height="950" loading="lazy" decoding="async"></figure>
+          <figure class="jq" data-paper="pink" style="--r:1.8deg"><img src="a/laiki_14.webp" alt="A dog on a pink lead, seen from above" width="741" height="927" loading="lazy" decoding="async"></figure>
+          <figure class="jq" data-paper="pink" style="--r:-2deg"><img src="a/lens_gg2.webp" alt="Backstage at Golden Gym in three frames: a phone, a machine, a break" width="760" height="950" loading="lazy" decoding="async"></figure>
+          <figure class="jq" data-paper="pink" style="--r:1.2deg"><img src="a/ggrun_4.webp" alt="Backstage in black and white: two runners jumping and laughing" width="760" height="950" loading="lazy" decoding="async"></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────── thread four: the direction ─────────────── -->
+  <section id="t-direction" class="band thread" data-weft="yellow" data-name="the direction" data-says="creative consulting" aria-labelledby="td-h">
+    <header class="th wrap">
+      <p class="eyebrow"><span class="spool"></span>thread four — creative consulting</p>
+      <h2 id="td-h"><span class="ser">Every brand gets lost</span> <span class="loud">sometimes.</span></h2>
+      <p class="hand role">aka your spirit guide</p>
+    </header>
+    <div class="wrap">
+      <svg id="tangle" viewBox="0 0 1200 330" aria-hidden="true"><path id="tgb" pathLength="1"/><path id="tga" pathLength="1"/></svg>
+      <p class="found"><span class="loud">Relevant. Bold.</span> <span class="ser">Still you.</span></p>
+      <ul class="offer">
+        <li>Creative direction</li>
+        <li>Brand vision</li>
+        <li>Cultural positioning</li>
       </ul>
     </div>
   </section>
@@ -967,9 +982,11 @@ figure img{width:100%;height:auto}
       </div>
       <h3 class="play-h"><span class="loud">Play that works.</span></h3>
       <div class="play">
-        <figure class="pic" style="--r:-.8deg"><video muted loop playsinline preload="none" data-src="a/v_tri.mp4" poster="a/v_tri_p.webp" aria-label="τριαλαλούμ, a very short film: Athens in flashes"></video><figcaption><b lang="el">τριαλαλούμ</b>, a (very) short film. Shot by <b><a href="https://www.instagram.com/emmafesaki/" target="_blank" rel="noopener">@emmafesaki</a></b></figcaption></figure>
-        <figure class="pic" style="--r:1.6deg"><img src="a/manifesto_2.webp" alt="Hand-drawn poster of two hands playing cat’s cradle with an orange thread. Lettering: In the ensuing chaos, we saw beauty. In this beauty, we found purpose." width="695" height="927" loading="lazy" decoding="async"><figcaption>Our manifesto, drawn by <b><a href="https://www.instagram.com/iliminili/" target="_blank" rel="noopener">@iliminili</a></b></figcaption></figure>
+        <figure class="pic" style="--r:-1.6deg"><img src="a/manifesto_1.webp" alt="Hand-drawn poster of a wooden loom on pink and yellow. Lettering: LOOM began when someone noticed a loose thread on the fabric of culture, and pulled it." width="695" height="927" loading="lazy" decoding="async"></figure>
+        <figure class="pic" style="--r:1.2deg"><img src="a/manifesto_2.webp" alt="Hand-drawn poster of two hands playing cat’s cradle with an orange thread. Lettering: In the ensuing chaos, we saw beauty. In this beauty, we found purpose." width="695" height="927" loading="lazy" decoding="async"></figure>
+        <figure class="pic" style="--r:-1deg"><img src="a/manifesto_3.webp" alt="Hand-drawn poster of the LOOM logo sitting on a scribbled table. Lettering: Together, we are a hub. Your cultural translator. Your creative friend. Your designated driver. Your spirit guide. Welcome to LOOM." width="695" height="927" loading="lazy" decoding="async"></figure>
       </div>
+      <p class="hand play-by">our manifesto, drawn by <a href="https://www.instagram.com/iliminili/" target="_blank" rel="noopener">@iliminili</a></p>
       <ul class="offer">
         <li>Co-creation projects</li>
         <li>Experimental formats</li>
@@ -979,27 +996,23 @@ figure img{width:100%;height:auto}
     </div>
   </section>
 
-  <!-- ─────────────── the whole cloth ─────────────── -->
-  <section id="whole" class="band" data-weft="cream" data-name="the whole cloth" data-says="one job, all five threads" aria-labelledby="wc-h">
+  <!-- ─────────────── got loomed ─────────────── -->
+  <section id="clients" class="band" data-weft="cream" data-name="got loomed" data-says="clients, so far" aria-labelledby="cl-h">
     <div class="wrap">
-      <p class="eyebrow">all five threads, one cloth</p>
-      <h2 id="wc-h" class="wc-h"><span class="loud fit" lang="el">φεταλόβερ</span><span class="say">for <span lang="el">Τυροκομείο Καλομοίρης</span>, est. 1928</span></h2>
-    </div>
-    <div class="line" id="line1">
-      <div class="line-in">
-        <figure class="peg" style="--r:-3deg"><img src="a/feta_01.webp" alt="An elderly man in a Greece cap at the street market, carrying an illustrated Kalomiris tote" width="741" height="927" loading="lazy" decoding="async"></figure>
-        <figure class="peg" style="--r:2deg"><img src="a/kal_truck.webp" alt="A young man with a black Kalomiris tote in front of a blue truck" width="741" height="926" loading="lazy" decoding="async"></figure>
-        <figure class="peg" style="--r:-1.5deg"><img src="a/laiki_12.webp" alt="An elderly woman in a blue dress pulling a shopping trolley past the fruit stalls" width="741" height="927" loading="lazy" decoding="async"></figure>
-        <figure class="peg" style="--r:3deg"><img src="a/feta_03.webp" alt="A woman holding sunflowers, a black Kalomiris tote on her shoulder" width="741" height="927" loading="lazy" decoding="async"></figure>
-        <figure class="peg" style="--r:-2deg"><img src="a/kal_couple.webp" alt="A couple in the Kalomiris shop with a φεταλόβερ tote and sunflowers" width="741" height="926" loading="lazy" decoding="async"></figure>
-      </div>
+      <p class="eyebrow">clients, so far</p>
+      <h2 id="cl-h" class="cl-h"><span class="loud fit">got loomed</span> <span class="hand">(you'd be in good company)</span></h2>
+      <ul class="rack" id="rack">
+        <li>Tsakiris Mallas</li><li>Golden Gym</li><li lang="el">Τυροκομείο Καλομοίρης</li><li>FAOS</li><li>Sinsay</li><li>Athens College</li>
+        <li>Livewise</li><li>The Tidy Guru</li><li>Blue Sails</li><li>Golden Gym Run Club</li><li>Kaya Healgram</li><li>Sun of a Beach</li>
+        <li>Rom Com</li><li>mimi bar Athens</li><li>Fresh Line</li><li>Venture Garden</li><li>Alba Hub for Entrepreneurship &amp; Development</li>
+        <li>Plinthos Architects</li><li lang="el" style="text-transform:none">μάιμέτσοβο</li><li>Uplodio</li><li>Tierra</li>
+      </ul>
     </div>
   </section>
 
   <!-- ─────────────── the knot ─────────────── -->
   <section id="knot" class="band" data-weft="pink" data-name="the knot" data-says="say hello" aria-labelledby="kn-h">
     <div class="wrap kn">
-      <blockquote class="kn-q"><p class="ser">“We want to do everything alone.</p><p class="hand">then we remember that the best work happens with the right people.”</p><footer class="eyebrow">Angie Simon — founder &amp; director</footer></blockquote>
       <h2 id="kn-h" class="kn-h"><span class="loud">Got a loose<br>thread?</span></h2>
       <p class="hand kn-s"><span data-doodle="arrowdown">bring it. we'll pull.</span></p>
       <div class="kn-mail">
@@ -1010,8 +1023,10 @@ figure img{width:100%;height:auto}
         <li><a href="https://www.instagram.com/loomcreativehub__/" target="_blank" rel="noopener">Instagram</a></li>
         <li><a href="https://www.linkedin.com/company/loom-creative-hub/" target="_blank" rel="noopener">LinkedIn</a></li>
       </ul>
+      <p class="kn-who eyebrow">Angie Simon — founder &amp; director</p>
       <canvas id="rug" width="1200" height="260" role="img" aria-label="The whole page, drawn as a striped rag rug"></canvas>
       <p class="kn-foot"><span id="woven">You just wove this.</span> <span>LOOM Creative Hub · Athens</span></p>
+      <p class="credit">With @j.mantzas, @jokontaa, @iliminili, @napan_studio, @dtzikas.film, @nikos_sera, @inkspit_rats, and everyone else in the group chat.</p>
     </div>
   </section>
 </main>
@@ -2019,7 +2034,7 @@ function updQuestions() {
   if (idx !== qCur) { qCur = idx; qCount.lastChild.textContent = `question ${idx + 1} / ${n}`; }
 }
 
-/* ── thread two: a line that gets lost, then finds its way out ── */
+/* ── thread four: a line that gets lost, then finds its way out ── */
 const TG = { box: track($('#tangle')), a: $('#tga'), b: $('#tgb'), p: -1 };
 function drawTangle() {
   const small = W < 700, w = small ? 600 : 1200, h = small ? 420 : 330, my = h * 0.5, pts = [];
@@ -2056,7 +2071,23 @@ function updFilm() {
   FS.big.style.transform = `translate3d(${(W * 0.06 - e * FS.bigMax).toFixed(1)}px,0,0)`;
 }
 
-/* ── thread four: athens → paris, stitched ── */
+/* ── the campaigns: the pictures pass, and the title says which one you are in ── */
+const CP = { pin: track($('#cppin')), track: $('#cptrack'), g: $$('.cp-g'), t: $$('#cptitles .cp-t'), span: [], max: 0, cur: 0 };
+function measureCP() {
+  const last = CP.g[CP.g.length - 1];
+  CP.span = CP.g.map(g => [g.offsetLeft, g.offsetLeft + g.offsetWidth]);
+  CP.max = Math.max(0, last.offsetLeft + last.offsetWidth - W * (W < 700 ? 0.92 : 0.93));
+}
+function updCampaigns() {
+  if (!inView(CP.pin, 200)) return;
+  const x = pinP(CP.pin) * CP.max;
+  CP.track.style.transform = `translate3d(${(-x).toFixed(1)}px,0,0)`;
+  let k = 0, best = -1;                          // the one that fills most of the screen gives the title
+  CP.span.forEach(([l, r], i) => { const v = Math.min(r - x, W) - Math.max(l - x, 0); if (v > best) { best = v; k = i; } });
+  if (k !== CP.cur) { CP.t[CP.cur].classList.remove('on'); CP.t[k].classList.add('on'); CP.cur = k; }
+}
+
+/* ── thread two: athens → paris, stitched ── */
 const RT = { pin: track($('#rtpin')), path: $('#rtpath'), under: $('#rtpathb'), needle: $('#rtneedle'), pass: $('#rtpass'), v: $('#rtv'), i: $('#rti'), len: 0, lastN: -1 };
 function measureRT() {
   const small = W < 700, svg = $('#rtsvg');
@@ -2086,19 +2117,6 @@ function updRoute() {
   let a = sstep(0.0, 0.1, p); set(RT.pass, a, `rotate(-2.5deg) translateY(${((1 - a) * 30).toFixed(1)}px)`);
   a = sstep(0.42, 0.54, p); set(RT.v, a, `rotate(4deg) scale(${(0.8 + 0.2 * easeOutBack(a)).toFixed(3)})`);
   a = sstep(0.72, 0.84, p); set(RT.i, a, `rotate(-5deg) scale(${(0.8 + 0.2 * easeOutBack(a)).toFixed(3)})`);
-}
-
-/* ── the washing line: prints that swing when you move ── */
-const wholeEl = track($('#whole')), pegs = $$('.peg'); const pegA = pegs.map(() => 0), pegV = pegs.map(() => 0);
-function updPegs(dt) {
-  if (!inView(wholeEl, 100) || RM) return;
-  const push = clamp(S.v * 9, -10, 10);
-  for (let i = 0; i < pegs.length; i++) {
-    const target = -push * (0.6 + (i % 3) * 0.3);
-    pegV[i] += (target - pegA[i]) * 0.02 - pegV[i] * 0.07; pegA[i] += pegV[i] * (dt / 16);
-    const base = parseFloat(pegs[i].style.getPropertyValue('--r')) || 0;
-    pegs[i].style.transform = `rotate(${(base + pegA[i]).toFixed(2)}deg)`;
-  }
 }
 
 /* ── thread five: your turn at the loom ── */
@@ -2374,7 +2392,7 @@ function fitAll() {
 resizeHooks.push(() => {
   fitAll(); doodles.forEach(d => { if (d.vis || !d.cv) drawDoodle(d, doodleTick); });
   if (mqRow && mqRow.firstElementChild) mqW = mqRow.firstElementChild.getBoundingClientRect().width || 1;
-  measureFS(); measureRT(); drawTangle(); drawRug();
+  measureFS(); measureCP(); measureRT(); drawTangle(); drawRug();
 });
 
 
@@ -2412,7 +2430,7 @@ function frame(now) {
   }
   const wordsLive = s < T.end + 0.5;                 // keep driving the words until every one has fully left
   if (wordsLive || wordsOn) { act1Words(s, t); wordsOn = wordsLive; }
-  updHub(t); updYarns(); updQuestions(); updTangle(); updFilm(); updRoute(); updPegs(dt); updKnot(); updSelvedge(); updDoodles(t);
+  updHub(t); updYarns(); updQuestions(); updTangle(); updFilm(); updCampaigns(); updRoute(); updKnot(); updSelvedge(); updDoodles(t);
   for (const h of frameHooks) h(t, dt);
 
   PT.px = PT.x; PT.py = PT.y;
@@ -2478,8 +2496,8 @@ init();
 
 <script>
 /* ── Tsakiris Mallas takes Paris ──
-   One sticky stage, three of LOOM's own films from the trip: Paris by day in the fog,
-   then the night takes over and the screen cuts to the next film as you scroll.
+   One sticky stage, three of LOOM's own films from the trip: night, then Paris by day in the fog,
+   then night again. The screen cuts to the next film as you scroll.
    Tap the screen to watch the film that is on, whole, with sound. */
 (() => {
   const stage = document.getElementById('prstage'); if (!stage) return;
@@ -2531,8 +2549,8 @@ init();
   function frame() {
     raf = 0; if (!G) layout();
     const p = progress(); if (Math.abs(p - lastP) < 1e-4) return; lastP = p;
-    fog.style.opacity = (1 - ease(lin(.30, .42, p))).toFixed(3);
-    stage.classList.toggle('is-night', p > .36);
+    fog.style.opacity = (ease(lin(.30, .40, p)) * (1 - ease(lin(.62, .72, p)))).toFixed(3);
+    stage.classList.toggle('is-night', p < CUTS[0] || p > CUTS[1]);
     brand.style.transform = `translateX(${lerp(2.5, -2.5, p).toFixed(2)}vw)`;
     const t = ease(lin(0, .14, p));
     scr.style.transform = `translate(${G.x.toFixed(1)}px,${G.y.toFixed(1)}px) rotate(${lerp(-2.6, -0.8, t).toFixed(2)}deg) scale(${lerp(.86, 1, t).toFixed(3)})`;
