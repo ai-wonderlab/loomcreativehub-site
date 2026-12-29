@@ -544,9 +544,9 @@ figure img{width:100%;height:auto}
   .pr-brand{font-size:clamp(32px,11.2vw,88px)}
   .pr-takes{font-size:clamp(36px,11vw,64px)}
   .prscreen{padding:5px;box-shadow:3px 4px 0 rgba(0,0,0,.6)}
-  .pr-caps{top:calc(100% + 12px)}
+  .pr-caps{top:calc(100% + 26px)}
   .pr-caps p{font-size:22px}
-  .pr-tap{font-size:18px;right:10px}
+  .pr-tap{font-size:18px;right:10px;top:auto;bottom:-15px}
   .pr-n{left:10px}
   .pr-line .wide{font-size:17px}.pr-line .hand{font-size:21px}
   .prbox-x{right:0}
@@ -2597,6 +2597,7 @@ init();
   const scr = document.getElementById('prscreen'), num = scr.querySelector('.pr-n b');
   const vids = [...scr.querySelectorAll('video')], caps = [...scr.querySelectorAll('.pr-caps p')];
   const box = document.getElementById('prbox'), bv = document.getElementById('prboxv'), bx = document.getElementById('prboxx');
+  document.body.appendChild(box);                // out of the cloth, so the loom never covers the film or its controls
   const RMq = matchMedia('(prefers-reduced-motion: reduce)');
   const CUTS = [.36, .68];                       // where the screen cuts to the next film
   const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
@@ -2611,7 +2612,7 @@ init();
     const bp = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--bandpx')) || (mob ? clamp(H * .15, 84, 130) : clamp(H * .2, 120, 210));
     stage.style.setProperty('--sh', '0px');
     const sr = stage.getBoundingClientRect(), br = brand.getBoundingClientRect();
-    const lineH = line.offsetHeight || 40, capH = mob ? 66 : 50, pad = mob ? 10 : 16;
+    const lineH = line.offsetHeight || 40, capH = mob ? 80 : 50, pad = mob ? 10 : 16;
     const top = (br.top - sr.top) + br.height + (mob ? 30 : 22);
     const bottom = H - bp - lineH - (mob ? 16 : 22);
     const sh = Math.max(120, Math.min(bottom - top - capH, (W * (mob ? .94 : .8) - pad) * 9 / 16));
@@ -2654,6 +2655,7 @@ init();
   function load() {
     small = W ? W < 700 : innerWidth < 700;
     vids.forEach(v => { if (!v.src) { v.src = small ? v.dataset.prs : v.dataset.pr; v.loop = true; v.load(); } });
+    playState();                                 // landing here from the map: loading cancels an earlier play()
   }
   function playState() {
     vids.forEach((v, i) => {
