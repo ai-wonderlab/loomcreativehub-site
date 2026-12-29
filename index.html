@@ -203,9 +203,8 @@ figure img{width:100%;height:auto}
 /* ── thread three: the story ── */
 .fspin{height:310vh;position:relative;margin-top:clamp(10px,3vh,40px)}
 .fsstage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
-.fs-big{position:absolute;left:0;top:clamp(58px,8vh,90px);font-family:var(--f-vary);font-variation-settings:'wdth' var(--wd,151);font-weight:1000;text-transform:uppercase;font-size:clamp(46px,10.6vw,196px);line-height:.8;white-space:nowrap;color:var(--hot);letter-spacing:-.03em;will-change:transform;transform-origin:0 0}
 .fstrack{position:absolute;left:0;bottom:calc(var(--bandpx,160px) + 9.5vh);display:flex;align-items:flex-end;gap:clamp(14px,2.4vw,38px);padding-left:10vw;will-change:transform}
-.reel{flex:none;--rw:min(19.5vw,calc((100svh - var(--bandpx,160px) - 318px)*.5625));width:clamp(140px,var(--rw),300px);transform:rotate(var(--r));background:var(--cream);color:var(--ink);padding:8px 8px 10px;box-shadow:4px 6px 0 rgba(23,17,15,.9)}
+.reel{flex:none;--rw:min(21vw,calc((90.5svh - var(--bandpx,160px) - 156px)*.5625));width:clamp(140px,var(--rw),390px);transform:rotate(var(--r));background:var(--cream);color:var(--ink);padding:8px 8px 10px;box-shadow:4px 6px 0 rgba(23,17,15,.9)}
 .reel video{width:100%;aspect-ratio:9/16;object-fit:cover;background:var(--ink)}
 .reel figcaption{font-size:12.5px;line-height:1.25;margin-top:8px;font-variation-settings:'wdth' 104;min-height:3.9em}
 .reel b{font-variation-settings:'wdth' 125;font-weight:800;text-transform:uppercase;letter-spacing:.07em;font-size:11px}
@@ -457,9 +456,8 @@ figure img{width:100%;height:auto}
   .rt-i{left:14px;width:46vw}
   .rt-v{width:44vw}
   .rt-say{display:none}
-  .reel{--rw:min(58vw,calc((100svh - var(--bandpx,120px) - 356px)*.5625))}
+  .reel{--rw:min(68vw,calc((87svh - var(--bandpx,120px) - 162px)*.5625))}
   .fstrack{bottom:calc(var(--bandpx,120px) + 13vh)}
-  .fs-big{font-size:17vw}
   .hud button{font-size:17px;padding:6px 11px 7px}
   .lens-g{grid-template-columns:1fr 1fr}
   .lens-g figure:nth-child(3n+2){margin-top:0}.lens-g figure:nth-child(2n){margin-top:16%}
@@ -794,7 +792,6 @@ figure img{width:100%;height:auto}
     </header>
     <div class="fspin" id="fspin">
       <div class="fsstage">
-        <p class="fs-big" id="fsbig" aria-hidden="true">scroll-stopping</p>
         <div class="fstrack" id="fstrack">
           <figure class="reel" style="--r:-2deg"><video muted loop playsinline preload="none" data-src="a/v_gg4.mp4" poster="a/v_gg4_p.webp" aria-label="Golden Gym"></video><figcaption><b>Golden Gym</b> “Faces”, the new ones. Real members, real trainers. Directed by @dtzikas.film.</figcaption></figure>
           <figure class="reel" style="--r:1.5deg"><video muted loop playsinline preload="none" data-src="a/v_kal1.mp4" poster="a/v_kal1_p.webp" aria-label="Kalomiris"></video><figcaption><b>Kalomiris</b> <span lang="el">φεταλόβερ</span>, the campaign. The totes go shopping.</figcaption></figure>
@@ -1972,18 +1969,14 @@ function updTangle() {
 }
 
 /* ── thread three: the reel that stops your scroll ── */
-const FS = { pin: track($('#fspin')), track: $('#fstrack'), big: $('#fsbig'), max: 0, bigMax: 0, wd: 110 };
+const FS = { pin: track($('#fspin')), track: $('#fstrack'), max: 0 };
 function measureFS() {
   FS.max = Math.max(0, FS.track.scrollWidth - W * 0.62);
-  FS.bigMax = Math.max(0, FS.big.scrollWidth * 1.25 - W * 0.9);
 }
 function updFilm() {
   if (!inView(FS.pin, 200)) return;
   const p = pinP(FS.pin), e = RM ? p : p;
   FS.track.style.transform = `translate3d(${(-e * FS.max).toFixed(1)}px,0,0)`;
-  FS.wd += ((151 - clamp(Math.abs(S.v) * 55, 0, 100)) - FS.wd) * 0.12;      // the word squeezes when you rush it
-  FS.big.style.setProperty('--wd', FS.wd.toFixed(1));
-  FS.big.style.transform = `translate3d(${(W * 0.06 - e * FS.bigMax).toFixed(1)}px,0,0)`;
 }
 
 /* ── the campaigns: one long mixed row that passes under the word ── */
