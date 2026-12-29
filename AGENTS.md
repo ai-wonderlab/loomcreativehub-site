@@ -18,7 +18,7 @@ This file is the memory of the project. Read it first, whoever you are (ChatGPT 
 | Domain | `loomcreativehub.com` + `www`, registered at Squarespace Domains (registrant: LOOM Creative Hub Athens), DNS on Google Cloud DNS. A/AAAA → GitHub Pages, `www` CNAME → `ai-wonderlab.github.io`. |
 | Publish | **Every push to `main` is live within about a minute.** There is no build step, no bundler, no framework. |
 
-Do not delete or rename: `CNAME` (keeps the custom domain), `.nojekyll` (tells GitHub to serve files as they are).
+Do not delete or rename: `CNAME` (keeps the custom domain), `.nojekyll` (tells GitHub to serve files as they are), `google14aaf07169c84b09.html` (proves to Google Search Console that the site is LOOM's; without it the site is no longer verified).
 
 ## Structure
 
